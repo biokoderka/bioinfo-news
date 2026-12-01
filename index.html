@@ -280,6 +280,24 @@ footer a:hover{color:var(--purple2)}
 </head>
 <body>
 
+<!-- Kalendarz bioinformatyczny: promocja do 31.12.2026, potem baner sam znika -->
+<style>
+  #cal-banner{display:flex;align-items:center;justify-content:center;gap:10px;flex-wrap:wrap;text-align:center;
+    padding:10px 44px 10px 20px;font-family:Inter,'Plus Jakarta Sans',system-ui,sans-serif;font-size:13px;font-weight:600;line-height:1.45;
+    background:linear-gradient(90deg,#7a30b8,#ff2d9b,#ff85c8);color:#1a0014;position:relative;z-index:101}
+  #cal-banner a{color:#1a0014;text-decoration:underline;white-space:nowrap}
+  #cal-banner button{position:absolute;right:12px;top:50%;transform:translateY(-50%);background:none;border:none;
+    color:#1a0014;opacity:.7;font-size:15px;font-weight:800;cursor:pointer;padding:2px 6px}
+  #cal-banner button:hover{opacity:1}
+</style>
+<div id="cal-banner">
+  <span>🎄 <b>Kalendarz bioinformatyczny</b>: 24 kroki od „nie wiem, od czego zacząć” do planu na 2027</span>
+  <a href="https://www.naffy.io/biokoderka/kalendarz-bioinformatyczny-24-kroki-od-nie-wiem-od-czego-zaczac-do-planu-na-2027-how?utm_source=bioinfonews&utm_medium=referral&utm_campaign=kalendarz-2027&utm_content=top-banner" target="_blank" rel="noopener" data-umami-event="kalendarz-click" data-umami-event-place="bioinfonews-top-banner">Zobacz kalendarz →</a>
+  <button type="button" onclick="this.parentElement.remove()" aria-label="Zamknij">✕</button>
+</div>
+<script>if(new Date() >= new Date('2027-01-01T00:00:00+01:00')){document.getElementById('cal-banner').remove();}</script>
+
+
 <header>
   <div class="header-inner">
     <a class="logo" href="index.html">
