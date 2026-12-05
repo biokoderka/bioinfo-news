@@ -1,7 +1,100 @@
 {
  "month": "2026-11",
- "count": 2089,
+ "count": 2135,
  "entries": [
+  {
+   "type": "research",
+   "source": "medRxiv",
+   "title": "Baseline Adjustment in Pharmacogenomic Change-from-Baseline Analyses: A Literature Review, Causal Framework, and Estimand-Based Perspective",
+   "description": "Baseline adjustment in pharmacogenomic genome-wide association studies (PGx GWAS) of change-from-baseline (CFB) outcomes remains controversial because baseline may play different causal roles depending on study design.",
+   "url": "https://doi.org/10.64898/2026.11.23.26368790",
+   "date": "2026-11-30",
+   "tags": [
+    "genomika",
+    "leki",
+    "kliniczne"
+   ],
+   "article_type": "przeglad",
+   "id": "r-bee6cdb78075",
+   "score": 1.0
+  },
+  {
+   "type": "research",
+   "source": "medRxiv",
+   "title": "The Madrid Manic Group (MadManic) Cohort: Multi-Omics and Digital Phenotyping For the Studies of Severe Mental Disorders and Suicidality",
+   "description": "Severe mental disorders (SMDs), including bipolar disorder, schizophrenia, and major depressive disorder, are highly complex conditions associated with a substantial clinical burden and an increased suicide risk.",
+   "url": "https://doi.org/10.64898/2026.04.14.26350865",
+   "date": "2026-11-30",
+   "tags": [
+    "genomika",
+    "transkryptomika",
+    "wielo-omika",
+    "leki",
+    "kliniczne",
+    "bazy-danych"
+   ],
+   "article_type": "narzedzie-art",
+   "id": "r-09027e1b3018",
+   "score": 1.0
+  },
+  {
+   "type": "research",
+   "source": "medRxiv",
+   "title": "Suicidality phenotypes reflect both shared and distinct genetic factors",
+   "description": "BackgroundSuicidality phenotypes, including suicidal ideation (SI), non-fatal suicide attempt (SA), and suicide death (SD), are heritable and exhibit both shared and phenotype-specific genetic influences. MethodsUsing…",
+   "url": "https://doi.org/10.64898/2026.05.14.26353207",
+   "date": "2026-11-30",
+   "tags": [
+    "genomika"
+   ],
+   "article_type": "eksperymentalne",
+   "id": "r-07e19781ed29",
+   "score": 1.0
+  },
+  {
+   "type": "research",
+   "source": "medRxiv",
+   "title": "Adults with disease-associated genotypes in genes prioritized for genomic newborn screening are frequently symptomatic but undiagnosed",
+   "description": "Genomic newborn screening (gNBS) can identify infants with treatable disorders, but its positive predictive value (PPV) remains uncertain.",
+   "url": "https://doi.org/10.64898/2026.06.10.26355380",
+   "date": "2026-11-30",
+   "tags": [
+    "genomika",
+    "kliniczne"
+   ],
+   "article_type": "przeglad",
+   "id": "r-b7895513d7b6",
+   "score": 1.0
+  },
+  {
+   "type": "research",
+   "source": "medRxiv",
+   "title": "Simulated state-based federated learning for predicting zero-dose vaccination status in Nigeria: a temporal validation study",
+   "description": "Can Nigerian states train a shared model of childhood vaccination status as accurately as a model trained on pooled records? We simulated state-based federated learning with Nigeria Demographic and Health Survey data…",
+   "url": "https://doi.org/10.64898/2026.11.30.26369106",
+   "date": "2026-11-30",
+   "tags": [
+    "ai-ml"
+   ],
+   "article_type": "benchmark",
+   "id": "r-aa02c5133c51",
+   "score": 1.0
+  },
+  {
+   "type": "research",
+   "source": "medRxiv",
+   "title": "Multiple instance visual bottlenecking for colonoscopy image-sequence vision-language diagnosis",
+   "description": "BackgroundColonoscopy examinations produce image sequences with substantial redundant visual information, which can challenge sequence-level diagnosis and structured report generation.",
+   "url": "https://doi.org/10.64898/2026.11.29.26369229",
+   "date": "2026-11-30",
+   "tags": [
+    "ai-ml",
+    "kliniczne"
+   ],
+   "article_type": "protokol",
+   "id": "r-08bdf604b5ab",
+   "score": 1.0
+  },
   {
    "type": "research",
    "source": "Bioinformatics (OUP)",
@@ -51,37 +144,6 @@
   },
   {
    "type": "research",
-   "source": "Bioinformatics (OUP)",
-   "title": "OvFilter: Unique k-mer guided overlap verification for long-read assembly in repetitive genomic regions.",
-   "description": "Motivation Highly repetitive genomic regions are a primary source of ambiguity in long-read data.",
-   "url": "https://doi.org/10.1093/bioinformatics/btag886",
-   "date": "2026-11-30",
-   "tags": [
-    "genomika"
-   ],
-   "article_type": "eksperymentalne",
-   "id": "r-da3ed3a9bb9b",
-   "score": 2.0
-  },
-  {
-   "type": "research",
-   "source": "Bioinformatics (OUP)",
-   "title": "MIMOSA: A Platform for Genomic Surveillance and Outbreak Detection in Clinical Microbiology.",
-   "description": "Summary MIMOSA is a genomic surveillance application that integrates allele-based genomic clustering with geospatial visualisation and configurable alerting to support the identification and investigation of…",
-   "url": "https://doi.org/10.1093/bioinformatics/btag896",
-   "date": "2026-11-30",
-   "tags": [
-    "genomika",
-    "epidemiologia",
-    "kliniczne",
-    "bazy-danych"
-   ],
-   "article_type": "eksperymentalne",
-   "id": "r-da22a8695fe5",
-   "score": 2.0
-  },
-  {
-   "type": "research",
    "source": "Nucleic Acids Research",
    "title": "The miRBase microRNA database: improving the sustainability and quality of microRNA gene annotation.",
    "description": "The miRBase database provides names to novel microRNA sequences and catalogs and distributes microRNA annotations in animals, plants, and viruses.",
@@ -123,20 +185,6 @@
    ],
    "article_type": "narzedzie-art",
    "id": "r-599f61be21ae",
-   "score": 2.0
-  },
-  {
-   "type": "research",
-   "source": "PLOS Computational Biology",
-   "title": "Epidemic reproduction numbers in spatial networks.",
-   "description": "The basic and effective reproduction numbers are widely used metrics for characterizing the dynamics of infectious disease epidemics.",
-   "url": "https://doi.org/10.1371/journal.pcbi.1014947",
-   "date": "2026-11-30",
-   "tags": [
-    "inne"
-   ],
-   "article_type": "narzedzie-art",
-   "id": "r-8c1da25e28c5",
    "score": 2.0
   },
   {
@@ -281,6 +329,51 @@
    "article_type": "eksperymentalne",
    "id": "r-f26609f90c08",
    "score": 1.0
+  },
+  {
+   "type": "research",
+   "source": "Bioinformatics (OUP)",
+   "title": "OvFilter: Unique k-mer guided overlap verification for long-read assembly in repetitive genomic regions.",
+   "description": "Motivation Highly repetitive genomic regions are a primary source of ambiguity in long-read data.",
+   "url": "https://doi.org/10.1093/bioinformatics/btag886",
+   "date": "2026-11-30",
+   "tags": [
+    "genomika"
+   ],
+   "article_type": "eksperymentalne",
+   "id": "r-da3ed3a9bb9b",
+   "score": 2.0
+  },
+  {
+   "type": "research",
+   "source": "Bioinformatics (OUP)",
+   "title": "MIMOSA: A Platform for Genomic Surveillance and Outbreak Detection in Clinical Microbiology.",
+   "description": "Summary MIMOSA is a genomic surveillance application that integrates allele-based genomic clustering with geospatial visualisation and configurable alerting to support the identification and investigation of…",
+   "url": "https://doi.org/10.1093/bioinformatics/btag896",
+   "date": "2026-11-30",
+   "tags": [
+    "genomika",
+    "epidemiologia",
+    "kliniczne",
+    "bazy-danych"
+   ],
+   "article_type": "eksperymentalne",
+   "id": "r-da22a8695fe5",
+   "score": 2.0
+  },
+  {
+   "type": "research",
+   "source": "PLOS Computational Biology",
+   "title": "Epidemic reproduction numbers in spatial networks.",
+   "description": "The basic and effective reproduction numbers are widely used metrics for characterizing the dynamics of infectious disease epidemics.",
+   "url": "https://doi.org/10.1371/journal.pcbi.1014947",
+   "date": "2026-11-30",
+   "tags": [
+    "inne"
+   ],
+   "article_type": "narzedzie-art",
+   "id": "r-8c1da25e28c5",
+   "score": 2.0
   },
   {
    "type": "branza",
@@ -1287,21 +1380,6 @@
    "score": 1.0
   },
   {
-   "type": "narzedzie",
-   "source": "GitHub · moritztng/tt-bio",
-   "title": "tt-bio v0.49.0",
-   "description": "## [0.49.0] - 2026-11-29 ### Added - **Device-resident RFD4-Proteina training (`--resident`, `--mesh`, `--dry-run`) beats NVIDIA DGX B200 on throughput per dollar on both one Blackhole chip and a full 32-chip Blackhole Galaxy.** On Blackhole, `--resident` is on by default with `-",
-   "url": "https://github.com/moritztng/tt-bio/releases/tag/v0.49.0",
-   "date": "2026-11-29",
-   "tags": [
-    "ai-ml",
-    "struktury",
-    "narzedzia"
-   ],
-   "id": "r-1568687bac04",
-   "score": 1.0
-  },
-  {
    "type": "research",
    "source": "arXiv (q-bio)",
    "title": "Right Look, Wrong Destination: What Velocity-Field Models of Perturbation Cannot See Yet",
@@ -1332,6 +1410,21 @@
   },
   {
    "type": "narzedzie",
+   "source": "GitHub · moritztng/tt-bio",
+   "title": "tt-bio v0.49.0",
+   "description": "## [0.49.0] - 2026-11-29 ### Added - **Device-resident RFD4-Proteina training (`--resident`, `--mesh`, `--dry-run`) beats NVIDIA DGX B200 on throughput per dollar on both one Blackhole chip and a full 32-chip Blackhole Galaxy.** On Blackhole, `--resident` is on by default with `-",
+   "url": "https://github.com/moritztng/tt-bio/releases/tag/v0.49.0",
+   "date": "2026-11-29",
+   "tags": [
+    "ai-ml",
+    "struktury",
+    "narzedzia"
+   ],
+   "id": "r-1568687bac04",
+   "score": 1.0
+  },
+  {
+   "type": "narzedzie",
    "source": "GitHub · David-OConnor/molchanica",
    "title": "molchanica 0.5.6",
    "description": "- UI fixes on smaller screens or with more UI panels open; a related fix to viewport center - Can view electron density and potential as output by Q chem programs - Added PySCF - Misc UI fixes",
@@ -1343,6 +1436,620 @@
    ],
    "id": "r-c0a3c9d37eda",
    "score": 1.0
+  },
+  {
+   "type": "research",
+   "source": "bioRxiv",
+   "title": "Publicly Available Genomic Evidence for Nipah and Avian Influenza Viruses in Bangladesh: A Scoping Assessment of Metadata Completeness and Surveillance Representativeness at the Human-Animal Interface",
+   "description": "Bangladesh experiences recurrent Nipah virus (NiV) outbreaks and sustained avian influenza virus (AIV) activity.",
+   "url": "https://doi.org/10.64898/2026.11.23.768755",
+   "date": "2026-11-28",
+   "tags": [
+    "genomika",
+    "epidemiologia"
+   ],
+   "article_type": "przeglad",
+   "id": "r-a1418b1cf5e7",
+   "score": 2.0
+  },
+  {
+   "type": "research",
+   "source": "bioRxiv",
+   "title": "Efficient 3D Cell Tracking by Integer Programming Guided by Self-Supervised Division Scores",
+   "description": "Recognizing divisions in cell tracking is difficult when cells are densely packed and divide frequently. A daughter can lie closer to a neighbor than to its mother, misleading distance-based linking.",
+   "url": "https://doi.org/10.64898/2026.11.17.767274",
+   "date": "2026-11-28",
+   "tags": [
+    "ai-ml"
+   ],
+   "article_type": "eksperymentalne",
+   "id": "r-48f472799ace",
+   "score": 2.0
+  },
+  {
+   "type": "research",
+   "source": "bioRxiv",
+   "title": "Distill-Mol: Learning unified molecular representations via cross-modal fusion and hierarchical geometric distillation",
+   "description": "Molecular representation learning aims to link molecular structures to downstream tasks in drug discovery and materials design.",
+   "url": "https://doi.org/10.64898/2026.11.17.767226",
+   "date": "2026-11-28",
+   "tags": [
+    "ai-ml",
+    "leki"
+   ],
+   "article_type": "benchmark",
+   "id": "r-c14ef910d715",
+   "score": 2.0
+  },
+  {
+   "type": "research",
+   "source": "bioRxiv",
+   "title": "A Reproducible, Leakage-Aware Machine Learning Pipeline for Antimicrobial Peptide Activity Prediction",
+   "description": "Antimicrobial peptides (AMPs) are key alternatives to conventional antibiotics, but published machine learning models may overestimate predictive performance because of positive-class sequence redundancy and data…",
+   "url": "https://doi.org/10.64898/2026.11.26.769488",
+   "date": "2026-11-28",
+   "tags": [
+    "ai-ml",
+    "struktury",
+    "kliniczne",
+    "narzedzia"
+   ],
+   "article_type": "narzedzie-art",
+   "id": "r-8c0817c9e4f3",
+   "score": 3.0
+  },
+  {
+   "type": "research",
+   "source": "bioRxiv",
+   "title": "Can we infer mechanisms governing PMF generation and partitioning from existing experimental data? A model-based identifiability analysis",
+   "description": "Photosynthesis is a well-studied and essential biochemical process on Earth.",
+   "url": "https://doi.org/10.64898/2026.11.23.767962",
+   "date": "2026-11-28",
+   "tags": [
+    "modelowanie"
+   ],
+   "article_type": "eksperymentalne",
+   "id": "r-80c614b338e7",
+   "score": 2.0
+  },
+  {
+   "type": "research",
+   "source": "bioRxiv",
+   "title": "The fate of social dilemmas under randomly fluctuating growth rates",
+   "description": "We study three social dilemmas Prisoner's Dilemma, Hawk-Dove and Coordination games between two phenotypes whose intrinsic growth rates switch randomly with the environment, modeled as dichotomous noise.",
+   "url": "https://doi.org/10.64898/2026.11.26.769452",
+   "date": "2026-11-28",
+   "tags": [
+    "modelowanie"
+   ],
+   "article_type": "eksperymentalne",
+   "id": "r-9c6614897534",
+   "score": 2.0
+  },
+  {
+   "type": "research",
+   "source": "bioRxiv",
+   "title": "THREAD: a Bayesian nonparametric framework for resolving polygenic risk into multicellular programs",
+   "description": "Genome-wide association studies have linked thousands of loci to complex disease, yet translating these associations into the cellular mechanisms that generate risk remains difficult.",
+   "url": "https://doi.org/10.64898/2026.11.25.769208",
+   "date": "2026-11-28",
+   "tags": [
+    "genomika",
+    "single-cell",
+    "kliniczne"
+   ],
+   "article_type": "narzedzie-art",
+   "id": "r-6cfd70c090bb",
+   "score": 2.0
+  },
+  {
+   "type": "research",
+   "source": "bioRxiv",
+   "title": "High connectivity of an iconic seabird species may buffer genetic consequences of population declines",
+   "description": "In an era of biodiversity decline, molecular techniques are increasingly used to inform conservation strategies, including delineating management units, evaluating erosion of genetic diversity, and tracing the origin of…",
+   "url": "https://doi.org/10.64898/2026.11.26.769595",
+   "date": "2026-11-28",
+   "tags": [
+    "genomika",
+    "kliniczne"
+   ],
+   "article_type": "eksperymentalne",
+   "id": "r-f6c79e2c8889",
+   "score": 2.0
+  },
+  {
+   "type": "research",
+   "source": "bioRxiv",
+   "title": "A Mediator subunit regulates genome stability via direct and indirect transcriptional targets in Candida albicans",
+   "description": "Gene families often arise for effector proteins that serve critical functions in organismal survival and fitness.",
+   "url": "https://doi.org/10.64898/2026.11.19.767865",
+   "date": "2026-11-28",
+   "tags": [
+    "genomika",
+    "transkryptomika"
+   ],
+   "article_type": "eksperymentalne",
+   "id": "r-6e9f4dfd6ebb",
+   "score": 2.0
+  },
+  {
+   "type": "research",
+   "source": "bioRxiv",
+   "title": "Alternative reproductive morphs and sexes differ in DNA methylation along distinct genomic axes in Poecilia parae",
+   "description": "Biological diversity occurs not only between species and sexes, but also within the sexes.",
+   "url": "https://doi.org/10.64898/2026.11.25.769244",
+   "date": "2026-11-28",
+   "tags": [
+    "genomika"
+   ],
+   "article_type": "eksperymentalne",
+   "id": "r-701e9dafba81",
+   "score": 2.0
+  },
+  {
+   "type": "research",
+   "source": "bioRxiv",
+   "title": "Deconvoluting Latent Erythroid-Mitochondrial Transcriptomic Gradients and Technical Sample Structure in Severe Preeclampsia: A Stratified Sensitivity Framework for Public Placental RNA-Seq Datasets",
+   "description": "BackgroundBulk placental transcriptomic profiling has been widely deployed to elucidate the molecular pathogenesis of severe preeclampsia (sPE) and to nominate clinical biomarkers across diverse maternal populations.",
+   "url": "https://doi.org/10.64898/2026.11.20.768086",
+   "date": "2026-11-28",
+   "tags": [
+    "genomika",
+    "transkryptomika",
+    "kliniczne",
+    "narzedzia"
+   ],
+   "article_type": "przeglad",
+   "id": "r-bc0c4a672353",
+   "score": 2.0
+  },
+  {
+   "type": "research",
+   "source": "bioRxiv",
+   "title": "DASTevolve: Evolving executable protein-design programs with large language models",
+   "description": "Protein engineering often requires improving one property while preserving others across multiple regions or molecular states.",
+   "url": "https://doi.org/10.64898/2026.11.25.769346",
+   "date": "2026-11-28",
+   "tags": [
+    "immunoinformatyka",
+    "ai-ml",
+    "struktury"
+   ],
+   "article_type": "narzedzie-art",
+   "id": "r-c11ff3adfbd5",
+   "score": 2.0
+  },
+  {
+   "type": "research",
+   "source": "bioRxiv",
+   "title": "Identification of HIV-1 infected cells in single-cell multiome datasets using Kraken2",
+   "description": "Detecting HIV-1-infected cells in single-cell sequencing studies is challenging primarily due to low transcriptional activity, scarcity of infected cells, and high viral genetic variability.",
+   "url": "https://doi.org/10.64898/2026.11.27.767303",
+   "date": "2026-11-28",
+   "tags": [
+    "genomika",
+    "single-cell",
+    "transkryptomika",
+    "kliniczne",
+    "narzedzia"
+   ],
+   "article_type": "narzedzie-art",
+   "id": "r-f7236becb434",
+   "score": 2.0
+  },
+  {
+   "type": "research",
+   "source": "bioRxiv",
+   "title": "Recovering Missing Regulations by Multiplex Graph Aggregation of GRN Predictions (Technical Report)",
+   "description": "Gene regulatory networks (GRNs) capture the complex gene interactions underlying biological systems.",
+   "url": "https://doi.org/10.64898/2026.11.16.767195",
+   "date": "2026-11-28",
+   "tags": [
+    "genomika",
+    "single-cell",
+    "sieci-systemy",
+    "ai-ml"
+   ],
+   "article_type": "eksperymentalne",
+   "id": "r-b9d89fe0856a",
+   "score": 2.0
+  },
+  {
+   "type": "research",
+   "source": "bioRxiv",
+   "title": "TW-GMProt: Trust-Weighted Semi-Supervised Gated Modulation Protein Language Model for Antimicrobial Peptide Activity Prediction",
+   "description": "Antibiotic resistance poses a major global health threat, underscoring the need for faster approaches to antimicrobial discovery.",
+   "url": "https://doi.org/10.64898/2026.11.22.768079",
+   "date": "2026-11-28",
+   "tags": [
+    "ai-ml",
+    "leki"
+   ],
+   "article_type": "narzedzie-art",
+   "id": "r-7c9630a9b03f",
+   "score": 3.0
+  },
+  {
+   "type": "research",
+   "source": "bioRxiv",
+   "title": "A multidimensional benchmark of bulk RNA-seq simulators for task-specific evaluation of simulation fidelity",
+   "description": "Bulk RNA-seq simulators are widely used to develop and evaluate statistical methods, but their suitability depends on whether they preserve the properties of the data required for the intended downstream analysis.",
+   "url": "https://doi.org/10.64898/2026.11.25.768677",
+   "date": "2026-11-28",
+   "tags": [
+    "transkryptomika"
+   ],
+   "article_type": "benchmark",
+   "id": "r-a7439a9a07ae",
+   "score": 2.0
+  },
+  {
+   "type": "research",
+   "source": "bioRxiv",
+   "title": "BioGCD: A Biology-Guided Multimodal Framework for Compound and Combination Discovery",
+   "description": "Phenotype-based transcriptomic screening provides a powerful approach for therapeutic discovery by capturing how compounds reshape cellular states.",
+   "url": "https://doi.org/10.64898/2026.11.20.756733",
+   "date": "2026-11-28",
+   "tags": [
+    "transkryptomika",
+    "leki",
+    "kliniczne"
+   ],
+   "article_type": "narzedzie-art",
+   "id": "r-6bd2707a1b74",
+   "score": 2.0
+  },
+  {
+   "type": "research",
+   "source": "bioRxiv",
+   "title": "COMPASS: In silico reconstruction of single-cell-resolved spatial atlases via cross-omics distillation and coordinate refinement",
+   "description": "The spatial organization of single cells underlies tissue function, yet most spatial omics protocols capture multiple cells per spot.",
+   "url": "https://doi.org/10.64898/2026.11.20.768074",
+   "date": "2026-11-28",
+   "tags": [
+    "genomika",
+    "single-cell",
+    "wielo-omika",
+    "kliniczne"
+   ],
+   "article_type": "protokol",
+   "id": "r-e05ecf486d90",
+   "score": 2.0
+  },
+  {
+   "type": "research",
+   "source": "bioRxiv",
+   "title": "Cell-free identification of de novo designed minibinders as building blocks for targeted protein degraders",
+   "description": "Targeted protein degradation is a powerful strategy for manipulating protein abundance and function, but developing protein-based degraders typically requires laborious screening and optimization of target-specific…",
+   "url": "https://doi.org/10.64898/2026.11.22.768393",
+   "date": "2026-11-28",
+   "tags": [
+    "immunoinformatyka",
+    "struktury",
+    "narzedzia"
+   ],
+   "article_type": "narzedzie-art",
+   "id": "r-a62c7d7ee763",
+   "score": 2.0
+  },
+  {
+   "type": "research",
+   "source": "bioRxiv",
+   "title": "Flux-centric coarse-graining of hepatocyte metabolic network captures acute-on-chronic liver failure dynamics in alcohol-associated hepatitis",
+   "description": "Acute-on-chronic diseases are marked by progressive deterioration bifurcated by sudden shifts in the compensatory state.",
+   "url": "https://doi.org/10.64898/2026.11.26.769501",
+   "date": "2026-11-28",
+   "tags": [
+    "kliniczne",
+    "bazy-danych"
+   ],
+   "article_type": "narzedzie-art",
+   "id": "r-a35c1d2281aa",
+   "score": 2.0
+  },
+  {
+   "type": "research",
+   "source": "bioRxiv",
+   "title": "grassp: A graph-based framework unifies subcellular proteomics across assays and studies",
+   "description": "Mass spectrometry-based subcellular proteomics is generating a rapidly growing collection of protein localization datasets (\"maps\") across diverse biological contexts.",
+   "url": "https://doi.org/10.64898/2026.11.23.768756",
+   "date": "2026-11-28",
+   "tags": [
+    "proteomika",
+    "ai-ml"
+   ],
+   "article_type": "narzedzie-art",
+   "id": "r-9794f513dfe8",
+   "score": 2.0
+  },
+  {
+   "type": "research",
+   "source": "bioRxiv",
+   "title": "Recovering the Impacts of Landscape Changes through the Demographic History of a Western Ghats Endemic Bird",
+   "description": "Global landscapes are shaped by long-term palaeoclimatic changes and more recent, rapid anthropogenic changes. Changes in the demographic history of a species correspond to responses to changes in its natural habitat.",
+   "url": "https://doi.org/10.64898/2026.11.24.768910",
+   "date": "2026-11-28",
+   "tags": [
+    "genomika",
+    "modelowanie",
+    "narzedzia"
+   ],
+   "article_type": "eksperymentalne",
+   "id": "r-805dd46f6b39",
+   "score": 2.0
+  },
+  {
+   "type": "research",
+   "source": "bioRxiv",
+   "title": "PhyloRender: an interactive and agent-ready package for reproducible phylogenetic visualization",
+   "description": "Publication-quality phylogenetic figures are central to evolutionary biology and phylogenomics.",
+   "url": "https://doi.org/10.64898/2026.11.25.769218",
+   "date": "2026-11-28",
+   "tags": [
+    "ewolucja",
+    "narzedzia"
+   ],
+   "article_type": "protokol",
+   "id": "r-d1502ee6b714",
+   "score": 3.0
+  },
+  {
+   "type": "research",
+   "source": "bioRxiv",
+   "title": "Drivers of intraspecies mitochondrial genome evolution revealed by deep population sequencing of a major fungal wheat pathogen",
+   "description": "Mitochondria play crucial roles in eukaryotic cells, serving as hubs for energy conversion. Despite functional conservation, mitochondrial genomes exhibit astonishing rates of expansion and rearrangement.",
+   "url": "https://doi.org/10.64898/2026.11.27.769689",
+   "date": "2026-11-28",
+   "tags": [
+    "genomika",
+    "ewolucja"
+   ],
+   "article_type": "przeglad",
+   "id": "r-4f0895d60c82",
+   "score": 2.0
+  },
+  {
+   "type": "research",
+   "source": "bioRxiv",
+   "title": "Unifying Gene Regulatory Network Inference and Sequence-to-Expression Modeling via Bilinear Sparse Regression for De Novo TF-DNA Interaction Discovery",
+   "description": "Inferring transcription factor (TF)-DNA interactions from transcriptomic data is key to deciphering the genomic regulatory code.",
+   "url": "https://doi.org/10.64898/2026.11.26.769492",
+   "date": "2026-11-28",
+   "tags": [
+    "genomika",
+    "transkryptomika",
+    "sieci-systemy"
+   ],
+   "article_type": "narzedzie-art",
+   "id": "r-3079c7b5c420",
+   "score": 2.0
+  },
+  {
+   "type": "research",
+   "source": "bioRxiv",
+   "title": "whittle: annotation-preserving trimming and filtering of long reads",
+   "description": "Long reads from Oxford Nanopore and PacBio instruments can carry per-base annotations in unaligned BAM or FASTQ headers.",
+   "url": "https://doi.org/10.64898/2026.11.27.769621",
+   "date": "2026-11-28",
+   "tags": [
+    "genomika"
+   ],
+   "article_type": "narzedzie-art",
+   "id": "r-1f3c92bda5ee",
+   "score": 2.0
+  },
+  {
+   "type": "research",
+   "source": "bioRxiv",
+   "title": "A Calibrated Gate for Evaluating Synthetic Clinical Data",
+   "description": "Evaluation tools for synthetic patient records score fidelity (resemblance to real patients), utility (performance of models trained on the table) and privacy (exposure of real patients), combining them by arithmetic…",
+   "url": "https://doi.org/10.64898/2026.11.22.768435",
+   "date": "2026-11-28",
+   "tags": [
+    "kliniczne",
+    "narzedzia"
+   ],
+   "article_type": "przeglad",
+   "id": "r-1ef8cb9dafe5",
+   "score": 2.0
+  },
+  {
+   "type": "research",
+   "source": "bioRxiv",
+   "title": "Transcription Factor Binding Site Prediction in Microbial Biosynthetic Gene Cluster Families",
+   "description": "Motivation: Transcriptional regulation of biosynthetic gene clusters (BGCs) controls secondary metabolite production, yet the regulatory elements governing BGC expression remain largely uncharacterised and unmapped…",
+   "url": "https://doi.org/10.64898/2026.11.24.768815",
+   "date": "2026-11-28",
+   "tags": [
+    "genomika",
+    "narzedzia",
+    "bazy-danych"
+   ],
+   "article_type": "narzedzie-art",
+   "id": "r-06369d7ecd95",
+   "score": 2.0
+  },
+  {
+   "type": "research",
+   "source": "bioRxiv",
+   "title": "Conditional Dirichlet Flow Matching for exploring the sequence space of protein families",
+   "description": "Protein folds have evolved to support a diverse range of functions, and repurposing an existing fold can offer a more effective route to engineering new functions than designing a scaffold de novo.",
+   "url": "https://doi.org/10.64898/2026.11.26.769518",
+   "date": "2026-11-28",
+   "tags": [
+    "genomika",
+    "ai-ml",
+    "ewolucja"
+   ],
+   "article_type": "narzedzie-art",
+   "id": "r-38b9df9bffc5",
+   "score": 2.0
+  },
+  {
+   "type": "research",
+   "source": "bioRxiv",
+   "title": "PanPPI: ranking-trained protein embeddings for proteome-scale interaction screening",
+   "description": "Proteome-wide interaction screening requires ranking millions of protein pairs before costly structure prediction.",
+   "url": "https://doi.org/10.64898/2026.11.27.769337",
+   "date": "2026-11-28",
+   "tags": [
+    "ai-ml",
+    "struktury"
+   ],
+   "article_type": "benchmark",
+   "id": "r-49f26ecb4edd",
+   "score": 2.0
+  },
+  {
+   "type": "research",
+   "source": "bioRxiv",
+   "title": "Temperature Scaling as a Free Lunch for De Novo Peptide Sequencing: Further Gains from Training-Free Candidate Rescoring",
+   "description": "De novo peptide sequencing infers peptide sequences directly from tandem mass spectra without relying on a reference database, enabling the identification of peptides absent from reference collections.",
+   "url": "https://doi.org/10.64898/2026.11.23.768748",
+   "date": "2026-11-28",
+   "tags": [
+    "genomika",
+    "narzedzia",
+    "bazy-danych"
+   ],
+   "article_type": "eksperymentalne",
+   "id": "r-e24bdc13420d",
+   "score": 2.0
+  },
+  {
+   "type": "research",
+   "source": "bioRxiv",
+   "title": "R implementation of the NORMAgene data-driven qRT-PCR normalization algorithm",
+   "description": "Effective data normalization is essential in producing meaningful qRT-PCR results.",
+   "url": "https://doi.org/10.64898/2026.11.15.766780",
+   "date": "2026-11-28",
+   "tags": [
+    "modelowanie",
+    "narzedzia"
+   ],
+   "article_type": "narzedzie-art",
+   "id": "r-0b6c9cc284da",
+   "score": 2.0
+  },
+  {
+   "type": "research",
+   "source": "bioRxiv",
+   "title": "Enzymado: Are Protein Language Models Getting Better at Enzyme Tasks?",
+   "description": "Protein language model (PLM) embeddings are a common representation for enzyme engineering tasks.",
+   "url": "https://doi.org/10.64898/2026.11.26.769339",
+   "date": "2026-11-28",
+   "tags": [
+    "ai-ml",
+    "narzedzia",
+    "bazy-danych"
+   ],
+   "article_type": "benchmark",
+   "id": "r-99ab9b062ee0",
+   "score": 2.0
+  },
+  {
+   "type": "research",
+   "source": "bioRxiv",
+   "title": "A data engine for AI-assisted labeling of high-density sperm microscopy videos",
+   "description": "Computer-aided semen analysis (CASA) systems are the standard tools for quantifying sperm motility, concentration, and morphology, but they rely on classical algorithms that struggle with overlapping cells, collisions…",
+   "url": "https://doi.org/10.64898/2026.11.25.769178",
+   "date": "2026-11-28",
+   "tags": [
+    "narzedzia"
+   ],
+   "article_type": "narzedzie-art",
+   "id": "r-00b2bf38c1e7",
+   "score": 3.0
+  },
+  {
+   "type": "research",
+   "source": "bioRxiv",
+   "title": "Simultaneous Optimization of Codon Adaptation and Thermodynamic Stability in mRNA Therapeutics via Deep Reinforcement Learning",
+   "description": "Motivation. The efficacy of mRNA vaccines depends on translational efficiency and molecule stability, commonly captured by the codon adaptation index (CAI) and minimum free energy (MFE), respectively.",
+   "url": "https://doi.org/10.64898/2026.11.26.769446",
+   "date": "2026-11-28",
+   "tags": [
+    "immunoinformatyka",
+    "narzedzia"
+   ],
+   "article_type": "narzedzie-art",
+   "id": "r-066a3d4045fa",
+   "score": 2.0
+  },
+  {
+   "type": "research",
+   "source": "bioRxiv",
+   "title": "Lung tissue organization shapes influenza spread and immune control",
+   "description": "Type I interferon (IFN) is a central defense against influenza A virus, yet its effectiveness depends on lung tissue organization, often simplified in mechanistic models.",
+   "url": "https://doi.org/10.64898/2026.11.19.767682",
+   "date": "2026-11-28",
+   "tags": [
+    "ai-ml",
+    "modelowanie"
+   ],
+   "article_type": "eksperymentalne",
+   "id": "r-704dcbb88f2f",
+   "score": 2.0
+  },
+  {
+   "type": "research",
+   "source": "bioRxiv",
+   "title": "How Reliable Are Reconstructions of Complex Polyploid Histories? A Benchmark of Phylogenetic Inference Methods",
+   "description": "Polyploid phylogenetic inference methods are regularly applied to reconstruct allo- and autopolyploidization events in clades with complex evolutionary histories.",
+   "url": "https://doi.org/10.64898/2026.11.26.769415",
+   "date": "2026-11-28",
+   "tags": [
+    "ewolucja"
+   ],
+   "article_type": "benchmark",
+   "id": "r-f87cd2b79feb",
+   "score": 2.0
+  },
+  {
+   "type": "research",
+   "source": "bioRxiv",
+   "title": "Genetic regulation of hepatic retinoid storage is associated with distinct transcriptional networks and liver cellular composition in mice",
+   "description": "Background & Aims: Vitamin A status is determined by both dietary intake and genetic factors.",
+   "url": "https://doi.org/10.64898/2026.11.17.767435",
+   "date": "2026-11-28",
+   "tags": [
+    "genomika",
+    "transkryptomika",
+    "wielo-omika"
+   ],
+   "article_type": "eksperymentalne",
+   "id": "r-7d6b7276c417",
+   "score": 2.0
+  },
+  {
+   "type": "research",
+   "source": "bioRxiv",
+   "title": "Meiotic recombination rate in Drosophila melanogaster is robust to hypoxic conditions",
+   "description": "Meiotic recombination is often described as a plastic trait that responds to environmental stress, but the evidence across stressors is mixed and the role of oxygen availability in particular remains poorly resolved.",
+   "url": "https://doi.org/10.64898/2026.11.26.768981",
+   "date": "2026-11-28",
+   "tags": [
+    "transkryptomika",
+    "kliniczne"
+   ],
+   "article_type": "eksperymentalne",
+   "id": "r-eda3dc7b9ca1",
+   "score": 2.0
+  },
+  {
+   "type": "research",
+   "source": "bioRxiv",
+   "title": "Computational and structure-based analysis of the conserved 5'-3' exoribonuclease (XRN) family in plant species suggests seven potentially functional amino acid motifs within the N-terminal catalytic core",
+   "description": "Plant diseases and pests cause substantial crop losses worldwide, underscoring the need for safe and effective plant protection measures.",
+   "url": "https://doi.org/10.64898/2026.11.26.769122",
+   "date": "2026-11-28",
+   "tags": [
+    "struktury",
+    "ewolucja"
+   ],
+   "article_type": "eksperymentalne",
+   "id": "r-f14b3a886003",
+   "score": 2.0
   },
   {
    "type": "research",
@@ -1606,6 +2313,22 @@
    ],
    "id": "r-f5e224bd61a9",
    "score": 1.0
+  },
+  {
+   "type": "grant",
+   "source": "NIH RePORTER · University Of Pittsburgh At Pittsburgh · $503,758",
+   "title": "Preeclampsia and the Brain: Small vessel disease and cognitive function in early midlife",
+   "description": "Cerebral small vessel disease (cSVD) predisposes to vascular cognitive impairment and dementia, including Alzheimer’s Disease.",
+   "url": "https://reporter.nih.gov/project-details/6R01AG072646-06",
+   "date": "2026-11-27",
+   "tags": [
+    "neuronauka",
+    "kliniczne",
+    "granty"
+   ],
+   "article_type": null,
+   "id": "r-4f32839898a5",
+   "score": 0.3
   },
   {
    "type": "research",
@@ -2035,22 +2758,6 @@
    "article_type": "przeglad",
    "id": "r-79c62011bd1c",
    "score": 2.5
-  },
-  {
-   "type": "grant",
-   "source": "NIH RePORTER · University Of Pittsburgh At Pittsburgh · $503,758",
-   "title": "Preeclampsia and the Brain: Small vessel disease and cognitive function in early midlife",
-   "description": "Cerebral small vessel disease (cSVD) predisposes to vascular cognitive impairment and dementia, including Alzheimer’s Disease.",
-   "url": "https://reporter.nih.gov/project-details/6R01AG072646-06",
-   "date": "2026-11-27",
-   "tags": [
-    "neuronauka",
-    "kliniczne",
-    "granty"
-   ],
-   "article_type": null,
-   "id": "r-4f32839898a5",
-   "score": 0.3
   },
   {
    "type": "research",
@@ -3580,20 +4287,6 @@
   },
   {
    "type": "narzedzie",
-   "source": "GitHub · thetahealth/mirobody",
-   "title": "mirobody 1.6.3",
-   "description": "## What's Changed * resolver: no answer from half an abbreviation; one vitamin D series (#322, #323) by @saltyfishtree in https://github.com/thetahealth/mirobody/pull/331 * journal: write 头晕嗜睡 as two coded complaints, and code 嗜睡, 视线发糊 and a temple pain by @officialasishkumar in",
-   "url": "https://github.com/thetahealth/mirobody/releases/tag/1.6.3",
-   "date": "2026-11-26",
-   "tags": [
-    "kliniczne",
-    "narzedzia"
-   ],
-   "id": "r-94e24ec81794",
-   "score": 1.0
-  },
-  {
-   "type": "narzedzie",
    "source": "GitHub · FelixKrueger/Bismark",
    "title": "Bismark bismark-rust-v3.5.0",
    "description": "## What's Changed * wiki: output-name collision errors in troubleshooting; 3.4.0 source refresh by @FelixKrueger in https://github.com/FelixKrueger/Bismark/pull/1277 * dedup: --help says --umi_mismatches needs regular-file inputs by @FelixKrueger in https://github.com/FelixKruege",
@@ -3617,6 +4310,20 @@
     "narzedzia"
    ],
    "id": "r-65d4039fce39",
+   "score": 1.0
+  },
+  {
+   "type": "narzedzie",
+   "source": "GitHub · thetahealth/mirobody",
+   "title": "mirobody 1.6.3",
+   "description": "## What's Changed * resolver: no answer from half an abbreviation; one vitamin D series (#322, #323) by @saltyfishtree in https://github.com/thetahealth/mirobody/pull/331 * journal: write 头晕嗜睡 as two coded complaints, and code 嗜睡, 视线发糊 and a temple pain by @officialasishkumar in",
+   "url": "https://github.com/thetahealth/mirobody/releases/tag/1.6.3",
+   "date": "2026-11-26",
+   "tags": [
+    "kliniczne",
+    "narzedzia"
+   ],
+   "id": "r-94e24ec81794",
    "score": 1.0
   },
   {
@@ -6666,102 +7373,6 @@
   },
   {
    "type": "research",
-   "source": "Genome Research",
-   "title": "Chromosome-scale genome assembly and annotation of ‹i›Octodon degus‹/i›.",
-   "description": "High-quality reference genomes are essential for comparative and functional genomics yet remain unavailable for many emerging model organisms.",
-   "url": "https://doi.org/10.1101/gr.281858.126",
-   "date": "2026-11-23",
-   "tags": [
-    "genomika",
-    "narzedzia",
-    "bazy-danych"
-   ],
-   "article_type": "narzedzie-art",
-   "id": "r-f4df2516548d",
-   "score": 2.5
-  },
-  {
-   "type": "research",
-   "source": "Genome Research",
-   "title": "A new noninvasive prenatal paternity test based on double-nucleotide polymorphisms abates sequencing uncertainties and improves sensitivity.",
-   "description": "Noninvasive prenatal paternity testing (NIPAT) based on fetal cell-free DNA (fetal cfDNA) has gained increasing relevance in forensic genetics.",
-   "url": "https://doi.org/10.1101/gr.281702.125",
-   "date": "2026-11-23",
-   "tags": [
-    "genomika"
-   ],
-   "article_type": "protokol",
-   "id": "r-b55a198230ef",
-   "score": 2.5
-  },
-  {
-   "type": "research",
-   "source": "Genome Research",
-   "title": "Developmental transcriptomic analysis of cultured primary mouse cortical neurons reveals sex-specific expression of neuropeptides.",
-   "description": "Primary neuronal cultures derived from mouse tissue serve as an essential model for investigating neuronal development and function.",
-   "url": "https://doi.org/10.1101/gr.282180.126",
-   "date": "2026-11-23",
-   "tags": [
-    "genomika",
-    "transkryptomika",
-    "neuronauka",
-    "bazy-danych"
-   ],
-   "article_type": "eksperymentalne",
-   "id": "r-a8772077f5ec",
-   "score": 2.5
-  },
-  {
-   "type": "research",
-   "source": "Genome Research",
-   "title": "Interindividual gene expression variability implies stable regulation of brain-biased genes across organs in three ray-finned fishes.",
-   "description": "Phenotypic variation among individuals provides the raw material for evolution, and gene expression is a key mediator between genetic and phenotypic variation.",
-   "url": "https://doi.org/10.1101/gr.280317.124",
-   "date": "2026-11-23",
-   "tags": [
-    "genomika",
-    "transkryptomika",
-    "ewolucja",
-    "neuronauka"
-   ],
-   "article_type": "eksperymentalne",
-   "id": "r-1ae0249e5f8f",
-   "score": 2.5
-  },
-  {
-   "type": "research",
-   "source": "Genome Research",
-   "title": "Refining indel-trait and structural variant-trait associations with ‹i›LAVrefiner‹/i›.",
-   "description": "Structural variants (SVs) are major sources of human genetic diversity.",
-   "url": "https://doi.org/10.1101/gr.282617.126",
-   "date": "2026-11-23",
-   "tags": [
-    "genomika",
-    "transkryptomika",
-    "narzedzia"
-   ],
-   "article_type": "narzedzie-art",
-   "id": "r-3ac3eb0638bb",
-   "score": 2.5
-  },
-  {
-   "type": "research",
-   "source": "Genome Research",
-   "title": "Conditional diffusion for single-cell Hi-C data imputation and enhancement with scHiC-Diff.",
-   "description": "Single-cell high-throughput chromosome conformation capture (scHi-C) enables the analysis of cell-to-cell variability in three-dimensional (3D) genome organization, but its utility is severely limited by pervasive…",
-   "url": "https://doi.org/10.1101/gr.281897.126",
-   "date": "2026-11-23",
-   "tags": [
-    "genomika",
-    "single-cell",
-    "ai-ml"
-   ],
-   "article_type": "narzedzie-art",
-   "id": "r-bec5758adbc4",
-   "score": 2.5
-  },
-  {
-   "type": "research",
    "source": "arXiv (q-bio)",
    "title": "Tempering and few-shot calibration of pathology foundation models improve digital biomarker reproducibility across slide scanners",
    "description": "Pathology foundation models underpin a growing number of histology-based cancer biomarkers, but sensitivity to slide scanner-specific image signatures degrades cross-center reliability and reproducibility.",
@@ -7703,6 +8314,102 @@
    ],
    "id": "r-e990b8e3f2c7",
    "score": 1.0
+  },
+  {
+   "type": "research",
+   "source": "Genome Research",
+   "title": "Chromosome-scale genome assembly and annotation of ‹i›Octodon degus‹/i›.",
+   "description": "High-quality reference genomes are essential for comparative and functional genomics yet remain unavailable for many emerging model organisms.",
+   "url": "https://doi.org/10.1101/gr.281858.126",
+   "date": "2026-11-23",
+   "tags": [
+    "genomika",
+    "narzedzia",
+    "bazy-danych"
+   ],
+   "article_type": "narzedzie-art",
+   "id": "r-f4df2516548d",
+   "score": 2.5
+  },
+  {
+   "type": "research",
+   "source": "Genome Research",
+   "title": "A new noninvasive prenatal paternity test based on double-nucleotide polymorphisms abates sequencing uncertainties and improves sensitivity.",
+   "description": "Noninvasive prenatal paternity testing (NIPAT) based on fetal cell-free DNA (fetal cfDNA) has gained increasing relevance in forensic genetics.",
+   "url": "https://doi.org/10.1101/gr.281702.125",
+   "date": "2026-11-23",
+   "tags": [
+    "genomika"
+   ],
+   "article_type": "protokol",
+   "id": "r-b55a198230ef",
+   "score": 2.5
+  },
+  {
+   "type": "research",
+   "source": "Genome Research",
+   "title": "Developmental transcriptomic analysis of cultured primary mouse cortical neurons reveals sex-specific expression of neuropeptides.",
+   "description": "Primary neuronal cultures derived from mouse tissue serve as an essential model for investigating neuronal development and function.",
+   "url": "https://doi.org/10.1101/gr.282180.126",
+   "date": "2026-11-23",
+   "tags": [
+    "genomika",
+    "transkryptomika",
+    "neuronauka",
+    "bazy-danych"
+   ],
+   "article_type": "eksperymentalne",
+   "id": "r-a8772077f5ec",
+   "score": 2.5
+  },
+  {
+   "type": "research",
+   "source": "Genome Research",
+   "title": "Interindividual gene expression variability implies stable regulation of brain-biased genes across organs in three ray-finned fishes.",
+   "description": "Phenotypic variation among individuals provides the raw material for evolution, and gene expression is a key mediator between genetic and phenotypic variation.",
+   "url": "https://doi.org/10.1101/gr.280317.124",
+   "date": "2026-11-23",
+   "tags": [
+    "genomika",
+    "transkryptomika",
+    "ewolucja",
+    "neuronauka"
+   ],
+   "article_type": "eksperymentalne",
+   "id": "r-1ae0249e5f8f",
+   "score": 2.5
+  },
+  {
+   "type": "research",
+   "source": "Genome Research",
+   "title": "Refining indel-trait and structural variant-trait associations with ‹i›LAVrefiner‹/i›.",
+   "description": "Structural variants (SVs) are major sources of human genetic diversity.",
+   "url": "https://doi.org/10.1101/gr.282617.126",
+   "date": "2026-11-23",
+   "tags": [
+    "genomika",
+    "transkryptomika",
+    "narzedzia"
+   ],
+   "article_type": "narzedzie-art",
+   "id": "r-3ac3eb0638bb",
+   "score": 2.5
+  },
+  {
+   "type": "research",
+   "source": "Genome Research",
+   "title": "Conditional diffusion for single-cell Hi-C data imputation and enhancement with scHiC-Diff.",
+   "description": "Single-cell high-throughput chromosome conformation capture (scHi-C) enables the analysis of cell-to-cell variability in three-dimensional (3D) genome organization, but its utility is severely limited by pervasive…",
+   "url": "https://doi.org/10.1101/gr.281897.126",
+   "date": "2026-11-23",
+   "tags": [
+    "genomika",
+    "single-cell",
+    "ai-ml"
+   ],
+   "article_type": "narzedzie-art",
+   "id": "r-bec5758adbc4",
+   "score": 2.5
   },
   {
    "type": "narzedzie",
@@ -8686,20 +9393,6 @@
     "narzedzia"
    ],
    "id": "r-e01355d9f046",
-   "score": 1.0
-  },
-  {
-   "type": "narzedzie",
-   "source": "GitHub · nextflow-io/nextflow",
-   "title": "nextflow v26.10.7",
-   "description": "- Add `cuda` option to the accelerator directive (#8032) [cfcbe7326] - Add `azure.storage.nodeIdentity` (#8107) [e857655da] - Align `tower.autoLabels` tag keys with the Seqera scheduler (#8106) [2f0bc5a68] - Report the configured provider in the Seqera executor trace name (#8110)",
-   "url": "https://github.com/nextflow-io/nextflow/releases/tag/v26.10.7",
-   "date": "2026-11-20",
-   "tags": [
-    "inne",
-    "narzedzia"
-   ],
-   "id": "r-9a9dafdfffc5",
    "score": 1.0
   },
   {
@@ -10070,6 +10763,20 @@
    "article_type": "benchmark",
    "id": "r-c294d709892c",
    "score": 0.3
+  },
+  {
+   "type": "narzedzie",
+   "source": "GitHub · nextflow-io/nextflow",
+   "title": "nextflow v26.10.7",
+   "description": "- Add `cuda` option to the accelerator directive (#8032) [cfcbe7326] - Add `azure.storage.nodeIdentity` (#8107) [e857655da] - Align `tower.autoLabels` tag keys with the Seqera scheduler (#8106) [2f0bc5a68] - Report the configured provider in the Seqera executor trace name (#8110)",
+   "url": "https://github.com/nextflow-io/nextflow/releases/tag/v26.10.7",
+   "date": "2026-11-20",
+   "tags": [
+    "inne",
+    "narzedzia"
+   ],
+   "id": "r-9a9dafdfffc5",
+   "score": 1.0
   },
   {
    "type": "narzedzie",
@@ -17166,21 +17873,6 @@
    "score": 0.3
   },
   {
-   "type": "research",
-   "source": "Zenodo · dataset",
-   "title": "Kidney-Genetics Database",
-   "description": "A curated database of kidney disease-related genes with comprehensive annotations from multiple sources including PanelApp, ClinGen, GenCC, HPO, ClinVar, gnomAD, GTEx, UniProt, and STRING PPI networks.Features…",
-   "url": "https://zenodo.org/records/24223137",
-   "date": "2026-11-14",
-   "tags": [
-    "narzedzia",
-    "bazy-danych"
-   ],
-   "article_type": "eksperymentalne",
-   "id": "r-bef64591aea0",
-   "score": 0.3
-  },
-  {
    "type": "narzedzie",
    "source": "Zenodo · software",
    "title": "Workflows, scripts and analysis tables for the genomic characterization of Enterobacter chengduensis from a Tanzanian hospital",
@@ -17299,6 +17991,21 @@
    ],
    "id": "r-bd72453dec44",
    "score": 1.0
+  },
+  {
+   "type": "research",
+   "source": "Zenodo · dataset",
+   "title": "Kidney-Genetics Database",
+   "description": "A curated database of kidney disease-related genes with comprehensive annotations from multiple sources including PanelApp, ClinGen, GenCC, HPO, ClinVar, gnomAD, GTEx, UniProt, and STRING PPI networks.Features…",
+   "url": "https://zenodo.org/records/24223137",
+   "date": "2026-11-14",
+   "tags": [
+    "narzedzia",
+    "bazy-danych"
+   ],
+   "article_type": "eksperymentalne",
+   "id": "r-bef64591aea0",
+   "score": 0.3
   },
   {
    "type": "narzedzie",
@@ -17899,22 +18606,6 @@
    ],
    "article_type": "eksperymentalne",
    "id": "r-a4edf9bcd2f5",
-   "score": 2.5
-  },
-  {
-   "type": "research",
-   "source": "Genome Research",
-   "title": "Epigenomics of embryogenesis in turbot.",
-   "description": "Embryogenesis is the foundational step of ontogeny, in which a complex organism emerges from a single totipotent cell.",
-   "url": "https://doi.org/10.1101/gr.280355.124",
-   "date": "2026-11-13",
-   "tags": [
-    "genomika",
-    "transkryptomika",
-    "wielo-omika"
-   ],
-   "article_type": "eksperymentalne",
-   "id": "r-255e6748ffcf",
    "score": 2.5
   },
   {
@@ -18719,6 +19410,22 @@
    ],
    "id": "r-ae767ee627fb",
    "score": 1.0
+  },
+  {
+   "type": "research",
+   "source": "Genome Research",
+   "title": "Epigenomics of embryogenesis in turbot.",
+   "description": "Embryogenesis is the foundational step of ontogeny, in which a complex organism emerges from a single totipotent cell.",
+   "url": "https://doi.org/10.1101/gr.280355.124",
+   "date": "2026-11-13",
+   "tags": [
+    "genomika",
+    "transkryptomika",
+    "wielo-omika"
+   ],
+   "article_type": "eksperymentalne",
+   "id": "r-255e6748ffcf",
+   "score": 2.5
   },
   {
    "type": "research",
@@ -20672,83 +21379,6 @@
   },
   {
    "type": "research",
-   "source": "Genome Research",
-   "title": "Base composition reflects RNA polymerase II displacement.",
-   "description": "RNA polymerase II (Pol II) transcribes all protein-coding and many non-protein-coding genes in the genome.",
-   "url": "https://doi.org/10.1101/gr.281857.126",
-   "date": "2026-11-11",
-   "tags": [
-    "genomika",
-    "narzedzia"
-   ],
-   "article_type": "narzedzie-art",
-   "id": "r-300aa6dc6c4e",
-   "score": 2.5
-  },
-  {
-   "type": "research",
-   "source": "Genome Research",
-   "title": "The Vizitig pangenome and pantranscriptome explorer.",
-   "description": "Vizitig is the first platform for real-time exploration and querying of DNA and RNA sequence de Bruijn graphs across many samples, unifying visualization, metadata, and flexible search.",
-   "url": "https://doi.org/10.1101/gr.281948.126",
-   "date": "2026-11-11",
-   "tags": [
-    "genomika"
-   ],
-   "article_type": "eksperymentalne",
-   "id": "r-b9b5ab5dfbf7",
-   "score": 2.5
-  },
-  {
-   "type": "research",
-   "source": "Genome Research",
-   "title": "Liver X receptors participate in the fasting response by assisting CEBPB binding to enhancers and promoting the fasting transcriptional program.",
-   "description": "Upon fasting, a group of transcription factors (TFs) activates an extensive transcriptional program in the liver to alter hepatocyte metabolism and cope with fasting.",
-   "url": "https://doi.org/10.1101/gr.282119.126",
-   "date": "2026-11-11",
-   "tags": [
-    "genomika",
-    "transkryptomika"
-   ],
-   "article_type": "eksperymentalne",
-   "id": "r-aeb8d514db71",
-   "score": 2.5
-  },
-  {
-   "type": "research",
-   "source": "Genome Research",
-   "title": "Single-cell transcriptome analysis reveals onco-fetal reprogramming with implications for drug resistance and clinical outcome.",
-   "description": "Onco-fetal (OF) reprogramming of the tumor ecosystem induces fetal-like characteristics, leading to tumor growth and malignant progression.",
-   "url": "https://doi.org/10.1101/gr.281292.125",
-   "date": "2026-11-11",
-   "tags": [
-    "single-cell",
-    "transkryptomika",
-    "kliniczne",
-    "narzedzia"
-   ],
-   "article_type": "eksperymentalne",
-   "id": "r-25a6b556a42e",
-   "score": 2.5
-  },
-  {
-   "type": "research",
-   "source": "Genome Research",
-   "title": "Shared transcriptional consequences of epigenetic machinery disruption in murine neuronal progenitors.",
-   "description": "The Mendelian disorders of the epigenetic machinery (MDEMs) are an emerging group of disorders that commonly involve disruption of intellect and growth.",
-   "url": "https://doi.org/10.1101/gr.281473.125",
-   "date": "2026-11-11",
-   "tags": [
-    "genomika",
-    "transkryptomika",
-    "neuronauka"
-   ],
-   "article_type": "eksperymentalne",
-   "id": "r-ed0fe4fec073",
-   "score": 2.5
-  },
-  {
-   "type": "research",
    "source": "PLOS Computational Biology",
    "title": "Burst-to-burst information resetting in sequential rhythmic neural activity.",
    "description": "In multiple neural systems, networks of bursting neurons generate and coordinate robust sequential rhythms, such as those observed in central pattern generators (CPGs) that control motor activity.",
@@ -21369,6 +21999,83 @@
    "score": 1.0
   },
   {
+   "type": "research",
+   "source": "Genome Research",
+   "title": "Base composition reflects RNA polymerase II displacement.",
+   "description": "RNA polymerase II (Pol II) transcribes all protein-coding and many non-protein-coding genes in the genome.",
+   "url": "https://doi.org/10.1101/gr.281857.126",
+   "date": "2026-11-11",
+   "tags": [
+    "genomika",
+    "narzedzia"
+   ],
+   "article_type": "narzedzie-art",
+   "id": "r-300aa6dc6c4e",
+   "score": 2.5
+  },
+  {
+   "type": "research",
+   "source": "Genome Research",
+   "title": "The Vizitig pangenome and pantranscriptome explorer.",
+   "description": "Vizitig is the first platform for real-time exploration and querying of DNA and RNA sequence de Bruijn graphs across many samples, unifying visualization, metadata, and flexible search.",
+   "url": "https://doi.org/10.1101/gr.281948.126",
+   "date": "2026-11-11",
+   "tags": [
+    "genomika"
+   ],
+   "article_type": "eksperymentalne",
+   "id": "r-b9b5ab5dfbf7",
+   "score": 2.5
+  },
+  {
+   "type": "research",
+   "source": "Genome Research",
+   "title": "Liver X receptors participate in the fasting response by assisting CEBPB binding to enhancers and promoting the fasting transcriptional program.",
+   "description": "Upon fasting, a group of transcription factors (TFs) activates an extensive transcriptional program in the liver to alter hepatocyte metabolism and cope with fasting.",
+   "url": "https://doi.org/10.1101/gr.282119.126",
+   "date": "2026-11-11",
+   "tags": [
+    "genomika",
+    "transkryptomika"
+   ],
+   "article_type": "eksperymentalne",
+   "id": "r-aeb8d514db71",
+   "score": 2.5
+  },
+  {
+   "type": "research",
+   "source": "Genome Research",
+   "title": "Single-cell transcriptome analysis reveals onco-fetal reprogramming with implications for drug resistance and clinical outcome.",
+   "description": "Onco-fetal (OF) reprogramming of the tumor ecosystem induces fetal-like characteristics, leading to tumor growth and malignant progression.",
+   "url": "https://doi.org/10.1101/gr.281292.125",
+   "date": "2026-11-11",
+   "tags": [
+    "single-cell",
+    "transkryptomika",
+    "kliniczne",
+    "narzedzia"
+   ],
+   "article_type": "eksperymentalne",
+   "id": "r-25a6b556a42e",
+   "score": 2.5
+  },
+  {
+   "type": "research",
+   "source": "Genome Research",
+   "title": "Shared transcriptional consequences of epigenetic machinery disruption in murine neuronal progenitors.",
+   "description": "The Mendelian disorders of the epigenetic machinery (MDEMs) are an emerging group of disorders that commonly involve disruption of intellect and growth.",
+   "url": "https://doi.org/10.1101/gr.281473.125",
+   "date": "2026-11-11",
+   "tags": [
+    "genomika",
+    "transkryptomika",
+    "neuronauka"
+   ],
+   "article_type": "eksperymentalne",
+   "id": "r-ed0fe4fec073",
+   "score": 2.5
+  },
+  {
    "type": "narzedzie",
    "source": "GitHub · depictio/depictio",
    "title": "depictio v1.21.0-b4",
@@ -21984,22 +22691,6 @@
    ],
    "article_type": "narzedzie-art",
    "id": "r-8cc94d0c41df",
-   "score": 2.5
-  },
-  {
-   "type": "research",
-   "source": "Genome Research",
-   "title": "Derivation of doxorubicin mutational signatures in cancer.",
-   "description": "Doxorubicin is a chemotherapeutic agent used for the treatment of solid and hematopoietic malignancies. Doxorubicin acts as a DNA intercalator and inhibits the topoisomerase II enzyme, leading to double-stranded breaks.",
-   "url": "https://doi.org/10.1101/gr.281868.126",
-   "date": "2026-11-10",
-   "tags": [
-    "genomika",
-    "single-cell",
-    "kliniczne"
-   ],
-   "article_type": "eksperymentalne",
-   "id": "r-14a70dee4edc",
    "score": 2.5
   },
   {
@@ -23032,6 +23723,22 @@
    ],
    "id": "r-2058ccdfc943",
    "score": 1.0
+  },
+  {
+   "type": "research",
+   "source": "Genome Research",
+   "title": "Derivation of doxorubicin mutational signatures in cancer.",
+   "description": "Doxorubicin is a chemotherapeutic agent used for the treatment of solid and hematopoietic malignancies. Doxorubicin acts as a DNA intercalator and inhibits the topoisomerase II enzyme, leading to double-stranded breaks.",
+   "url": "https://doi.org/10.1101/gr.281868.126",
+   "date": "2026-11-10",
+   "tags": [
+    "genomika",
+    "single-cell",
+    "kliniczne"
+   ],
+   "article_type": "eksperymentalne",
+   "id": "r-14a70dee4edc",
+   "score": 2.5
   },
   {
    "type": "narzedzie",
