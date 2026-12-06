@@ -1,7 +1,57 @@
 {
  "month": "2026-11",
- "count": 2135,
+ "count": 2156,
  "entries": [
+  {
+   "type": "research",
+   "source": "bioRxiv",
+   "title": "Structural and functional signatures distinguish gain- and loss-of-function cancer mutations across diverse protein families.",
+   "description": "Gain-of-function (GOF) and loss-of-function (LOF) missense mutations are major drivers of cancer, with contrasting effects on protein function.",
+   "url": "https://doi.org/10.64898/2026.11.26.769491",
+   "date": "2026-11-30",
+   "tags": [
+    "genomika",
+    "proteomika",
+    "ai-ml",
+    "struktury",
+    "ewolucja",
+    "kliniczne",
+    "bazy-danych"
+   ],
+   "article_type": "benchmark",
+   "id": "r-bf0ab21d6497",
+   "score": 2.0
+  },
+  {
+   "type": "research",
+   "source": "bioRxiv",
+   "title": "Comparative Transcriptomic Analysis of a Kluyveromyces marxianus Chassis Expressing Heterologous Proteins with Different Expression Efficiencies",
+   "description": "Kluyveromyces marxianus (KM) is a promising host for recombinant protein production, yet host transcriptional responses associated with different protein expression efficiencies remain poorly understood.",
+   "url": "https://doi.org/10.64898/2026.11.26.769105",
+   "date": "2026-11-30",
+   "tags": [
+    "genomika",
+    "transkryptomika",
+    "struktury"
+   ],
+   "article_type": "eksperymentalne",
+   "id": "r-c16e200fd4b2",
+   "score": 2.0
+  },
+  {
+   "type": "research",
+   "source": "bioRxiv",
+   "title": "Integration with a toehold switch expands the dynamic range of a transcription factor-based whole-cell pyruvate biosensor",
+   "description": "Whole-cell biosensors based on transcription factors (TFs) provide a powerful approach for metabolite sensing, but their dynamic range can be constrained by the coupling of ligand recognition and reporter expression…",
+   "url": "https://doi.org/10.64898/2026.11.26.769166",
+   "date": "2026-11-30",
+   "tags": [
+    "genomika"
+   ],
+   "article_type": "narzedzie-art",
+   "id": "r-8586a18ac57c",
+   "score": 2.0
+  },
   {
    "type": "research",
    "source": "medRxiv",
@@ -97,53 +147,6 @@
   },
   {
    "type": "research",
-   "source": "Bioinformatics (OUP)",
-   "title": "Reframing Batch Effect Correction as a Continuous Transformation Learning Problem.",
-   "description": "Motivation Batch effects remain a major challenge in high-throughput biological data analysis, often introducing non-biological variation that confounds downstream inference.",
-   "url": "https://doi.org/10.1093/bioinformatics/btag894",
-   "date": "2026-11-30",
-   "tags": [
-    "ai-ml",
-    "narzedzia"
-   ],
-   "article_type": "eksperymentalne",
-   "id": "r-b7f3054d9ba9",
-   "score": 2.0
-  },
-  {
-   "type": "research",
-   "source": "Bioinformatics (OUP)",
-   "title": "GENETH'OFF: a flexible workflow for genome wide profiling of CRISPR/Cas off targets.",
-   "description": "Motivation We developed GENETH'OFF, a flexible single-command versatile Snakemake workflow designed for the comprehensive analysis of CRISPR/Cas9 related OFF-targets genomic positions from GUIDE-Seq derived…",
-   "url": "https://doi.org/10.1093/bioinformatics/btag898",
-   "date": "2026-11-30",
-   "tags": [
-    "genomika",
-    "narzedzia"
-   ],
-   "article_type": "protokol",
-   "id": "r-c5d2c9e9f829",
-   "score": 2.0
-  },
-  {
-   "type": "research",
-   "source": "Bioinformatics (OUP)",
-   "title": "R²DI: A Representation-independent Architecture for Predictive Ecological Transition Modelling in Microbiomes.",
-   "description": "Motivation Genome-resolved metagenomics enables microbial communities to be represented across complementary taxonomic and functional feature spaces, yet computational approaches for comparing how these…",
-   "url": "https://doi.org/10.1093/bioinformatics/btag882",
-   "date": "2026-11-30",
-   "tags": [
-    "genomika",
-    "mikrobiom",
-    "narzedzia",
-    "bazy-danych"
-   ],
-   "article_type": "narzedzie-art",
-   "id": "r-4e284115938b",
-   "score": 2.0
-  },
-  {
-   "type": "research",
    "source": "Nucleic Acids Research",
    "title": "The miRBase microRNA database: improving the sustainability and quality of microRNA gene annotation.",
    "description": "The miRBase database provides names to novel microRNA sequences and catalogs and distributes microRNA annotations in animals, plants, and viruses.",
@@ -172,20 +175,6 @@
    "article_type": "eksperymentalne",
    "id": "r-8a7751525844",
    "score": 2.5
-  },
-  {
-   "type": "research",
-   "source": "PLOS Computational Biology",
-   "title": "Multiscale learning and topological analysis across complex postures enable robust nematode size quantification in pharmacological assays.",
-   "description": "Body size is an important trait that reflects animal development and physiology.",
-   "url": "https://doi.org/10.1371/journal.pcbi.1014998",
-   "date": "2026-11-30",
-   "tags": [
-    "narzedzia"
-   ],
-   "article_type": "narzedzie-art",
-   "id": "r-599f61be21ae",
-   "score": 2.0
   },
   {
    "type": "research",
@@ -329,6 +318,67 @@
    "article_type": "eksperymentalne",
    "id": "r-f26609f90c08",
    "score": 1.0
+  },
+  {
+   "type": "research",
+   "source": "Bioinformatics (OUP)",
+   "title": "Reframing Batch Effect Correction as a Continuous Transformation Learning Problem.",
+   "description": "Motivation Batch effects remain a major challenge in high-throughput biological data analysis, often introducing non-biological variation that confounds downstream inference.",
+   "url": "https://doi.org/10.1093/bioinformatics/btag894",
+   "date": "2026-11-30",
+   "tags": [
+    "ai-ml",
+    "narzedzia"
+   ],
+   "article_type": "eksperymentalne",
+   "id": "r-b7f3054d9ba9",
+   "score": 2.0
+  },
+  {
+   "type": "research",
+   "source": "Bioinformatics (OUP)",
+   "title": "GENETH'OFF: a flexible workflow for genome wide profiling of CRISPR/Cas off targets.",
+   "description": "Motivation We developed GENETH'OFF, a flexible single-command versatile Snakemake workflow designed for the comprehensive analysis of CRISPR/Cas9 related OFF-targets genomic positions from GUIDE-Seq derived…",
+   "url": "https://doi.org/10.1093/bioinformatics/btag898",
+   "date": "2026-11-30",
+   "tags": [
+    "genomika",
+    "narzedzia"
+   ],
+   "article_type": "protokol",
+   "id": "r-c5d2c9e9f829",
+   "score": 2.0
+  },
+  {
+   "type": "research",
+   "source": "Bioinformatics (OUP)",
+   "title": "R²DI: A Representation-independent Architecture for Predictive Ecological Transition Modelling in Microbiomes.",
+   "description": "Motivation Genome-resolved metagenomics enables microbial communities to be represented across complementary taxonomic and functional feature spaces, yet computational approaches for comparing how these…",
+   "url": "https://doi.org/10.1093/bioinformatics/btag882",
+   "date": "2026-11-30",
+   "tags": [
+    "genomika",
+    "mikrobiom",
+    "narzedzia",
+    "bazy-danych"
+   ],
+   "article_type": "narzedzie-art",
+   "id": "r-4e284115938b",
+   "score": 2.0
+  },
+  {
+   "type": "research",
+   "source": "PLOS Computational Biology",
+   "title": "Multiscale learning and topological analysis across complex postures enable robust nematode size quantification in pharmacological assays.",
+   "description": "Body size is an important trait that reflects animal development and physiology.",
+   "url": "https://doi.org/10.1371/journal.pcbi.1014998",
+   "date": "2026-11-30",
+   "tags": [
+    "narzedzia"
+   ],
+   "article_type": "narzedzie-art",
+   "id": "r-599f61be21ae",
+   "score": 2.0
   },
   {
    "type": "research",
@@ -1335,6 +1385,259 @@
   },
   {
    "type": "research",
+   "source": "bioRxiv",
+   "title": "Inflammatory stimulation redirects SMC1A from speckle-proximal to peripheral chromatin within a functionally compartmentalized genome",
+   "description": "Nuclear architectural proteins have multiple regulatory roles, but how they respond to inflammatory stimulation within the three-dimensional nucleus is unclear.",
+   "url": "https://doi.org/10.64898/2026.07.06.736754",
+   "date": "2026-11-29",
+   "tags": [
+    "genomika",
+    "transkryptomika"
+   ],
+   "article_type": "eksperymentalne",
+   "id": "r-1c43c650d910",
+   "score": 2.0
+  },
+  {
+   "type": "research",
+   "source": "bioRxiv",
+   "title": "Joint localization and testing reveals spatial context of differential expression",
+   "description": "Multi-subject spatial transcriptomics is increasingly used to identify molecular differences across individuals and conditions while resolving where in tissue those differences occur.",
+   "url": "https://doi.org/10.64898/2026.10.28.758685",
+   "date": "2026-11-29",
+   "tags": [
+    "single-cell",
+    "transkryptomika",
+    "neuronauka"
+   ],
+   "article_type": "narzedzie-art",
+   "id": "r-a2d8760376d3",
+   "score": 2.0
+  },
+  {
+   "type": "research",
+   "source": "bioRxiv",
+   "title": "Divergence of TOR and AMPK regulators across 210 eukaryotes predicts a dispensable TOR in *Toxoplasma gondii*",
+   "description": "AMP-activated protein kinase (AMPK) and target of rapamycin (TOR) are the catalytic cores of the two major energy-sensing pathways in eukaryotes. Most of what is known about them is derived from model organisms.",
+   "url": "https://doi.org/10.64898/2026.09.26.754375",
+   "date": "2026-11-29",
+   "tags": [
+    "inne"
+   ],
+   "article_type": "benchmark",
+   "id": "r-f29634ca2c3f",
+   "score": 2.0
+  },
+  {
+   "type": "research",
+   "source": "bioRxiv",
+   "title": "Chromosome-level genome assembly of the hydrozoan jellyfish Cladonema pacificum",
+   "description": "The hydrozoan jellyfish Cladonema pacificum, which possesses experimentally tractable polyp and medusa stages, is an emerging cnidarian model for studies of regeneration, development, physiology, and behavior.",
+   "url": "https://doi.org/10.64898/2026.11.26.769559",
+   "date": "2026-11-29",
+   "tags": [
+    "genomika",
+    "transkryptomika",
+    "ewolucja",
+    "bazy-danych"
+   ],
+   "article_type": "narzedzie-art",
+   "id": "r-9b09b9abcda1",
+   "score": 2.0
+  },
+  {
+   "type": "research",
+   "source": "bioRxiv",
+   "title": "Applying AlphaGenome Variant Impact for SNV Prioritization",
+   "description": "AlphaGenome Atlas, released in September 2026, provides functional predictions for nearly all possible human single-nucleotide variants using the AlphaGenome Variant Impact (AVI) score.",
+   "url": "https://doi.org/10.64898/2026.09.26.754650",
+   "date": "2026-11-29",
+   "tags": [
+    "genomika",
+    "kliniczne",
+    "narzedzia"
+   ],
+   "article_type": "eksperymentalne",
+   "id": "r-4efbec06aecf",
+   "score": 2.0
+  },
+  {
+   "type": "research",
+   "source": "bioRxiv",
+   "title": "XTree enables memory-efficient, accurate short- and long-read pseudoalignment to large genome databases",
+   "description": "XTree is a k-mer-based aligner enabling rapid, memory-efficient alignment of sequencing reads to whole-genome reference databases with up to millions of genomes.",
+   "url": "https://doi.org/10.64898/2025.12.22.696015",
+   "date": "2026-11-29",
+   "tags": [
+    "genomika",
+    "narzedzia",
+    "bazy-danych"
+   ],
+   "article_type": "benchmark",
+   "id": "r-56ba0915ada5",
+   "score": 2.0
+  },
+  {
+   "type": "research",
+   "source": "bioRxiv",
+   "title": "BiomeGPT: A taxonomy-aware foundation model for the human microbiome",
+   "description": "The human microbiome encodes rich information about host health, yet current analysis pipelines remain narrowly optimized for individual tasks.",
+   "url": "https://doi.org/10.64898/2026.01.05.697599",
+   "date": "2026-11-29",
+   "tags": [
+    "mikrobiom",
+    "ai-ml",
+    "kliniczne",
+    "narzedzia"
+   ],
+   "article_type": "narzedzie-art",
+   "id": "r-f0b52ce0b167",
+   "score": 2.0
+  },
+  {
+   "type": "research",
+   "source": "bioRxiv",
+   "title": "Plant Bioengineering Atlas: A Knowledge Graph of Genes, DNA Constructs, and Plant Traits.",
+   "description": "Plant bioengineering has generated tens of thousands of genotype-to-phenotype relationships, but this knowledge remains fragmented across narrative literature and difficult to use computationally.",
+   "url": "https://doi.org/10.64898/2026.08.21.746270",
+   "date": "2026-11-29",
+   "tags": [
+    "ai-ml",
+    "narzedzia"
+   ],
+   "article_type": "narzedzie-art",
+   "id": "r-f823e0e7e87e",
+   "score": 2.0
+  },
+  {
+   "type": "research",
+   "source": "bioRxiv",
+   "title": "The de novo molecular evolution of a viper venom metalloproteinase inhibitor and its target network",
+   "description": "Molecular innovation and coevolution play major roles in the evolution of biological complexity and diversity, yet we have few instances in which we understand how proteins acquired novel biological and biochemical…",
+   "url": "https://doi.org/10.64898/2026.09.24.752146",
+   "date": "2026-11-29",
+   "tags": [
+    "proteomika",
+    "struktury",
+    "leki",
+    "ewolucja"
+   ],
+   "article_type": "eksperymentalne",
+   "id": "r-4208ebb2b0ed",
+   "score": 2.0
+  },
+  {
+   "type": "research",
+   "source": "bioRxiv",
+   "title": "Hit-and-run silencing of endogenous DUX4 by targeting DNA hypomethylation on D4Z4 repeat array in facioscapulohumeral muscular dystrophy",
+   "description": "Facioscapulohumeral muscular dystrophy (FSHD), a progressive skeletal muscle disorder, is characterized by DNA hypomethylation of the D4Z4 repeat array in the 4q35 region, resulting in aberrant DUX4 expression.",
+   "url": "https://doi.org/10.1101/2022.04.12.487997",
+   "date": "2026-11-29",
+   "tags": [
+    "transkryptomika",
+    "kliniczne",
+    "narzedzia"
+   ],
+   "article_type": "eksperymentalne",
+   "id": "r-4726282bfbf3",
+   "score": 2.0
+  },
+  {
+   "type": "research",
+   "source": "bioRxiv",
+   "title": "TIGRdisco: a tool for the discovery of TIGR arrays and TIGR-associated Tas proteins from nucleotide sequences",
+   "description": "Motivation Tandem Interspaced Guide RNA (TIGR)-TIGR-associated protein (Tas) represents a new class of RNA-guided DNA-targeting systems, characterized by a hypercompact Tas effector guided by tigRNAs processed from TIGR…",
+   "url": "https://doi.org/10.64898/2026.11.04.764119",
+   "date": "2026-11-29",
+   "tags": [
+    "genomika",
+    "mikrobiom",
+    "narzedzia"
+   ],
+   "article_type": "benchmark",
+   "id": "r-2f40850080d6",
+   "score": 2.0
+  },
+  {
+   "type": "research",
+   "source": "bioRxiv",
+   "title": "General, orders-of-magnitude faster whole-genome analysis with genotype representation graphs",
+   "description": "Whole-genome sequencing (WGS) of biobank-scale cohorts have generated datasets that traditional tabular genotype formats cannot efficiently store or analyze.",
+   "url": "https://doi.org/10.64898/2026.04.10.717786",
+   "date": "2026-11-29",
+   "tags": [
+    "genomika",
+    "kliniczne",
+    "narzedzia"
+   ],
+   "article_type": "narzedzie-art",
+   "id": "r-0f79e9abaf2a",
+   "score": 2.0
+  },
+  {
+   "type": "research",
+   "source": "bioRxiv",
+   "title": "Repeated drought amplifies DNA methylation at shared transposable element targets in Quercus lobata",
+   "description": "Long-lived trees experience repeated environmental stress over their lifetimes, and droughts are becoming more frequent with climate change.",
+   "url": "https://doi.org/10.64898/2026.07.14.738593",
+   "date": "2026-11-29",
+   "tags": [
+    "genomika"
+   ],
+   "article_type": "eksperymentalne",
+   "id": "r-b17e105ae214",
+   "score": 2.0
+  },
+  {
+   "type": "research",
+   "source": "bioRxiv",
+   "title": "GNMCADS: Sampling For Conformation Diversity With Gaussian Network Model Guided Condition Annealed Diffusion Sampler",
+   "description": "Biomolecules exist in diverse conformations underlying their biological functions.",
+   "url": "https://doi.org/10.64898/2026.08.28.747885",
+   "date": "2026-11-29",
+   "tags": [
+    "ai-ml",
+    "struktury",
+    "ewolucja"
+   ],
+   "article_type": "narzedzie-art",
+   "id": "r-bc5d9b782b77",
+   "score": 2.0
+  },
+  {
+   "type": "research",
+   "source": "bioRxiv",
+   "title": "BPQ_RNA: A Thermodynamically Informed, Hybrid Quantum-Classical Framework for RNA 2D Structure Prediction Including Chemical Modifications",
+   "description": "Predicting RNA secondary (2D) structural folds remains a Nondeterministic Polynomial-time (NP)-hard challenge.",
+   "url": "https://doi.org/10.64898/2026.11.25.769245",
+   "date": "2026-11-29",
+   "tags": [
+    "genomika",
+    "struktury",
+    "narzedzia",
+    "bazy-danych"
+   ],
+   "article_type": "narzedzie-art",
+   "id": "r-8009607b06b3",
+   "score": 2.0
+  },
+  {
+   "type": "research",
+   "source": "bioRxiv",
+   "title": "Memory genes respond strongly to genetic perturbations and have CpG-depleted promoters",
+   "description": "Genetically identical cells in the same environment differ in gene expression. For some genes, differences persist across cell divisions.",
+   "url": "https://doi.org/10.64898/2026.11.28.769752",
+   "date": "2026-11-29",
+   "tags": [
+    "transkryptomika",
+    "sieci-systemy"
+   ],
+   "article_type": "eksperymentalne",
+   "id": "r-c2b134a68dff",
+   "score": 2.0
+  },
+  {
+   "type": "research",
    "source": "medRxiv",
    "title": "A Foundational Exome Resource for Jordan: Regional Ancestry, Novel Variants, and Implications for Clinical Variant Interpretation",
    "description": "BackgroundThe genetic architecture of Middle Eastern populations is underrepresented in global genomic databases, which increases the rate of Variants of Uncertain Significance (VUSs) and complicates clinical variant…",
@@ -1380,6 +1683,21 @@
    "score": 1.0
   },
   {
+   "type": "narzedzie",
+   "source": "GitHub · tmlr-group/AlphaApollo",
+   "title": "AlphaApollo v0.3.0",
+   "description": "Public release of **AlphaApollo v0.3.0** — an open system for deep agentic reasoning across Math, Software, Biology, and Robotics. ### Highlights - **Unified multi-domain execution architecture** supporting native runtimes and external coding agents (such as Pi Coding Agent and C",
+   "url": "https://github.com/tmlr-group/AlphaApollo/releases/tag/v0.3.0",
+   "date": "2026-11-29",
+   "tags": [
+    "ai-ml",
+    "narzedzia",
+    "bazy-danych"
+   ],
+   "id": "r-db3c6b11956d",
+   "score": 1.0
+  },
+  {
    "type": "research",
    "source": "arXiv (q-bio)",
    "title": "Right Look, Wrong Destination: What Velocity-Field Models of Perturbation Cannot See Yet",
@@ -1410,6 +1728,20 @@
   },
   {
    "type": "narzedzie",
+   "source": "GitHub · David-OConnor/molchanica",
+   "title": "molchanica 0.5.6",
+   "description": "- UI fixes on smaller screens or with more UI panels open; a related fix to viewport center - Can view electron density and potential as output by Q chem programs - Added PySCF - Misc UI fixes",
+   "url": "https://github.com/David-OConnor/molchanica/releases/tag/0.5.6",
+   "date": "2026-11-29",
+   "tags": [
+    "inne",
+    "narzedzia"
+   ],
+   "id": "r-c0a3c9d37eda",
+   "score": 1.0
+  },
+  {
+   "type": "narzedzie",
    "source": "GitHub · moritztng/tt-bio",
    "title": "tt-bio v0.49.0",
    "description": "## [0.49.0] - 2026-11-29 ### Added - **Device-resident RFD4-Proteina training (`--resident`, `--mesh`, `--dry-run`) beats NVIDIA DGX B200 on throughput per dollar on both one Blackhole chip and a full 32-chip Blackhole Galaxy.** On Blackhole, `--resident` is on by default with `-",
@@ -1425,16 +1757,16 @@
   },
   {
    "type": "narzedzie",
-   "source": "GitHub · David-OConnor/molchanica",
-   "title": "molchanica 0.5.6",
-   "description": "- UI fixes on smaller screens or with more UI panels open; a related fix to viewport center - Can view electron density and potential as output by Q chem programs - Added PySCF - Misc UI fixes",
-   "url": "https://github.com/David-OConnor/molchanica/releases/tag/0.5.6",
-   "date": "2026-11-29",
+   "source": "GitHub · divonlan/genozip",
+   "title": "genozip genozip-15.0.101",
+   "description": "- Incremental speed improvements - Canceled diagnostic: --debug-codec - Better compression for BAM files created by DRAGEN ExpansionHunter - Minimum MacOS version supported is 14 (Sonoma) - Bug fixes",
+   "url": "https://github.com/divonlan/genozip/releases/tag/genozip-15.0.101",
+   "date": "2026-11-28",
    "tags": [
-    "inne",
+    "kliniczne",
     "narzedzia"
    ],
-   "id": "r-c0a3c9d37eda",
+   "id": "r-c77e2eb18732",
    "score": 1.0
   },
   {
@@ -9326,21 +9658,6 @@
   {
    "type": "narzedzie",
    "source": "Zenodo · software",
-   "title": "RCV: RNA Conformation Viewer",
-   "description": "RCV (RNA Conformation Viewer) v0.7.6, source code. Website: https://www.rnaconfviewer.com/ RCV (RNA Conformation Viewer) is a free, open-source desktop application that predicts the 3D conformations an RNA can adopt…",
-   "url": "https://zenodo.org/records/24413591",
-   "date": "2026-11-21",
-   "tags": [
-    "struktury",
-    "narzedzia"
-   ],
-   "article_type": null,
-   "id": "r-3ecfd4b4e3c1",
-   "score": 0.3
-  },
-  {
-   "type": "narzedzie",
-   "source": "Zenodo · software",
    "title": "CircleSeeker",
    "description": "CircleSeeker is the PacBio HiFi analysis software developed for MMC-seq. It reconstructs extrachromosomal circular DNA using tandem-repeat evidence from CtcReads-Core and split-read evidence from SplitReads-Core.",
    "url": "https://zenodo.org/records/24410294",
@@ -9380,6 +9697,21 @@
    ],
    "id": "r-3bfc2688c9e4",
    "score": 1.0
+  },
+  {
+   "type": "narzedzie",
+   "source": "Zenodo · software",
+   "title": "RCV: RNA Conformation Viewer",
+   "description": "RCV (RNA Conformation Viewer) v0.7.6, source code. Website: https://www.rnaconfviewer.com/ RCV (RNA Conformation Viewer) is a free, open-source desktop application that predicts the 3D conformations an RNA can adopt…",
+   "url": "https://zenodo.org/records/24413591",
+   "date": "2026-11-21",
+   "tags": [
+    "struktury",
+    "narzedzia"
+   ],
+   "article_type": null,
+   "id": "r-3ecfd4b4e3c1",
+   "score": 0.3
   },
   {
    "type": "narzedzie",
