@@ -1297,24 +1297,6 @@
    "score": 0.3
   },
   {
-   "type": "research",
-   "source": "Zenodo · dataset",
-   "title": "Integrative Network Pharmacology and Bioinformatics Analyses Identify Diosgenin as a Potential Modulator in Polycystic Ovary Syndrome",
-   "description": "Overview This dataset contains molecular dynamics (MD) simulation files supporting the study entitled “Integrative Network Pharmacology and Bioinformatics Analyses Identify Diosgenin as a Potential Modulator in…",
-   "url": "https://zenodo.org/records/24559758",
-   "date": "2026-11-30",
-   "tags": [
-    "transkryptomika",
-    "struktury",
-    "leki",
-    "narzedzia",
-    "bazy-danych"
-   ],
-   "article_type": "eksperymentalne",
-   "id": "r-5332dc641984",
-   "score": 0.3
-  },
-  {
    "type": "narzedzie",
    "source": "Zenodo · software",
    "title": "KarchinLab/opencravat-nf",
@@ -1373,6 +1355,24 @@
    ],
    "id": "r-54a59b380933",
    "score": 1.0
+  },
+  {
+   "type": "research",
+   "source": "Zenodo · dataset",
+   "title": "Integrative Network Pharmacology and Bioinformatics Analyses Identify Diosgenin as a Potential Modulator in Polycystic Ovary Syndrome",
+   "description": "Overview This dataset contains molecular dynamics (MD) simulation files supporting the study entitled “Integrative Network Pharmacology and Bioinformatics Analyses Identify Diosgenin as a Potential Modulator in…",
+   "url": "https://zenodo.org/records/24559758",
+   "date": "2026-11-30",
+   "tags": [
+    "transkryptomika",
+    "struktury",
+    "leki",
+    "narzedzia",
+    "bazy-danych"
+   ],
+   "article_type": "eksperymentalne",
+   "id": "r-5332dc641984",
+   "score": 0.3
   },
   {
    "type": "research",
@@ -4868,6 +4868,20 @@
    "score": 1.0
   },
   {
+   "type": "narzedzie",
+   "source": "GitHub · scverse/pertpy",
+   "title": "pertpy 1.5.2",
+   "description": "### ⚠️ Changed results * `DistanceTest` corrects only the group-versus-control p-values for multiple testing, since the control row entered the correction as an extra hypothesis and shifted the adjusted p-values and significance calls of the tested groups; the control keeps `pval",
+   "url": "https://github.com/scverse/pertpy/releases/tag/1.5.2",
+   "date": "2026-11-25",
+   "tags": [
+    "single-cell",
+    "narzedzia"
+   ],
+   "id": "r-11541ef6a9a3",
+   "score": 1.0
+  },
+  {
    "type": "branza",
    "source": "Endpoints News",
    "title": "Bayer goes to Hansoh for ADC deal worth $150M up front",
@@ -5723,20 +5737,6 @@
    "article_type": null,
    "id": "r-b6f17a423b24",
    "score": 0.3
-  },
-  {
-   "type": "narzedzie",
-   "source": "GitHub · scverse/pertpy",
-   "title": "pertpy 1.5.2",
-   "description": "### ⚠️ Changed results * `DistanceTest` corrects only the group-versus-control p-values for multiple testing, since the control row entered the correction as an extra hypothesis and shifted the adjusted p-values and significance calls of the tested groups; the control keeps `pval",
-   "url": "https://github.com/scverse/pertpy/releases/tag/1.5.2",
-   "date": "2026-11-25",
-   "tags": [
-    "single-cell",
-    "narzedzia"
-   ],
-   "id": "r-11541ef6a9a3",
-   "score": 1.0
   },
   {
    "type": "narzedzie",
@@ -7113,21 +7113,6 @@
     "narzedzia"
    ],
    "id": "r-46b02be40b55",
-   "score": 1.0
-  },
-  {
-   "type": "narzedzie",
-   "source": "GitHub · ucscGenomeBrowser/kent",
-   "title": "kent v506_branch.2",
-   "description": "- Several improvements to the BLAT results page based on user feedback, including alignment mouseovers in hgTracks that show the query range and aligned bases - Mismatch and insertion marks on alignment tracks are brighter and now have mouseovers that explain what they are - Fixe",
-   "url": "https://github.com/ucscGenomeBrowser/kent/releases/tag/v506_branch.2",
-   "date": "2026-11-23",
-   "tags": [
-    "genomika",
-    "bazy-danych",
-    "narzedzia"
-   ],
-   "id": "r-1388fa42de0b",
    "score": 1.0
   },
   {
@@ -8827,6 +8812,21 @@
    "article_type": null,
    "id": "r-c3f5a6e12d8e",
    "score": 0.3
+  },
+  {
+   "type": "narzedzie",
+   "source": "GitHub · ucscGenomeBrowser/kent",
+   "title": "kent v506_branch.2",
+   "description": "- Several improvements to the BLAT results page based on user feedback, including alignment mouseovers in hgTracks that show the query range and aligned bases - Mismatch and insertion marks on alignment tracks are brighter and now have mouseovers that explain what they are - Fixe",
+   "url": "https://github.com/ucscGenomeBrowser/kent/releases/tag/v506_branch.2",
+   "date": "2026-11-23",
+   "tags": [
+    "genomika",
+    "bazy-danych",
+    "narzedzia"
+   ],
+   "id": "r-1388fa42de0b",
+   "score": 1.0
   },
   {
    "type": "narzedzie",
@@ -14219,22 +14219,6 @@
   {
    "type": "narzedzie",
    "source": "Zenodo · software",
-   "title": "utrcalling",
-   "description": "Tools for generating and analyzing a count table of RNA Untranslated Region (UTRs) sizes from bulk or single-cell sequencing data.",
-   "url": "https://zenodo.org/records/24341309",
-   "date": "2026-11-18",
-   "tags": [
-    "genomika",
-    "single-cell",
-    "narzedzia"
-   ],
-   "article_type": null,
-   "id": "r-9c5bb30fd701",
-   "score": 0.3
-  },
-  {
-   "type": "narzedzie",
-   "source": "Zenodo · software",
    "title": "ysmatsuo-kyt/Nanopore_16S_Pipeline: v1.0.1",
    "description": "Bioinformatics pipeline for full-length 16S rRNA gene analysis using Nanopore sequencing",
    "url": "https://zenodo.org/records/24332224",
@@ -14306,6 +14290,22 @@
    ],
    "id": "r-e50ca6c94bbc",
    "score": 1.0
+  },
+  {
+   "type": "narzedzie",
+   "source": "Zenodo · software",
+   "title": "utrcalling",
+   "description": "Tools for generating and analyzing a count table of RNA Untranslated Region (UTRs) sizes from bulk or single-cell sequencing data.",
+   "url": "https://zenodo.org/records/24341309",
+   "date": "2026-11-18",
+   "tags": [
+    "genomika",
+    "single-cell",
+    "narzedzia"
+   ],
+   "article_type": null,
+   "id": "r-9c5bb30fd701",
+   "score": 0.3
   },
   {
    "type": "narzedzie",
