@@ -1579,21 +1579,6 @@
    "score": 1.0
   },
   {
-   "type": "narzedzie",
-   "source": "GitHub · tmlr-group/AlphaApollo",
-   "title": "AlphaApollo v0.3.0",
-   "description": "Public release of **AlphaApollo v0.3.0** — an open system for deep agentic reasoning across Math, Software, Biology, and Robotics. ### Highlights - **Unified multi-domain execution architecture** supporting native runtimes and external coding agents (such as Pi Coding Agent and C",
-   "url": "https://github.com/tmlr-group/AlphaApollo/releases/tag/v0.3.0",
-   "date": "2026-11-29",
-   "tags": [
-    "ai-ml",
-    "narzedzia",
-    "bazy-danych"
-   ],
-   "id": "r-db3c6b11956d",
-   "score": 1.0
-  },
-  {
    "type": "research",
    "source": "bioRxiv",
    "title": "Inflammatory stimulation redirects SMC1A from speckle-proximal to peripheral chromatin within a functionally compartmentalized genome",
@@ -1919,6 +1904,21 @@
    ],
    "article_type": "eksperymentalne",
    "id": "r-942763905992",
+   "score": 1.0
+  },
+  {
+   "type": "narzedzie",
+   "source": "GitHub · tmlr-group/AlphaApollo",
+   "title": "AlphaApollo v0.3.0",
+   "description": "Public release of **AlphaApollo v0.3.0** — an open system for deep agentic reasoning across Math, Software, Biology, and Robotics. ### Highlights - **Unified multi-domain execution architecture** supporting native runtimes and external coding agents (such as Pi Coding Agent and C",
+   "url": "https://github.com/tmlr-group/AlphaApollo/releases/tag/v0.3.0",
+   "date": "2026-11-29",
+   "tags": [
+    "ai-ml",
+    "narzedzia",
+    "bazy-danych"
+   ],
+   "id": "r-db3c6b11956d",
    "score": 1.0
   },
   {
@@ -3621,20 +3621,6 @@
   {
    "type": "narzedzie",
    "source": "Zenodo · software",
-   "title": "proTES",
-   "description": "proTES is a gateway for the GA4GH Task Execution Service (TES) API that federates TES instances.",
-   "url": "https://zenodo.org/records/24592271",
-   "date": "2026-11-27",
-   "tags": [
-    "narzedzia"
-   ],
-   "article_type": null,
-   "id": "r-16203d1a99eb",
-   "score": 0.3
-  },
-  {
-   "type": "narzedzie",
-   "source": "Zenodo · software",
    "title": "Cell Composition and Biological Signal Retention in DNA Methylation Foundation Models: A Comparative Benchmark — Code & Data Archive",
    "description": "Companion code, frozen benchmark results, sample-level out-of-fold predictions (oof_track1_aging.csv.gz, oof_track4_clinical.csv.gz), automated verification suite (54/54 passing tests), offline verifier…",
    "url": "https://zenodo.org/records/24589927",
@@ -3646,21 +3632,6 @@
    ],
    "article_type": null,
    "id": "r-d9ab288995bb",
-   "score": 0.3
-  },
-  {
-   "type": "narzedzie",
-   "source": "Zenodo · software",
-   "title": "Sylphy: Protein Sequence Representation: Encoders, Embeddings, and Reductions",
-   "description": "Protein sequence representation: encoders, embeddings, and reductions.",
-   "url": "https://zenodo.org/records/24588822",
-   "date": "2026-11-27",
-   "tags": [
-    "ai-ml",
-    "narzedzia"
-   ],
-   "article_type": null,
-   "id": "r-939d00ab6eaf",
    "score": 0.3
   },
   {
@@ -3734,6 +3705,35 @@
    ],
    "id": "r-109a2fce8113",
    "score": 1.0
+  },
+  {
+   "type": "narzedzie",
+   "source": "Zenodo · software",
+   "title": "proTES",
+   "description": "proTES is a gateway for the GA4GH Task Execution Service (TES) API that federates TES instances.",
+   "url": "https://zenodo.org/records/24592271",
+   "date": "2026-11-27",
+   "tags": [
+    "narzedzia"
+   ],
+   "article_type": null,
+   "id": "r-16203d1a99eb",
+   "score": 0.3
+  },
+  {
+   "type": "narzedzie",
+   "source": "Zenodo · software",
+   "title": "Sylphy: Protein Sequence Representation: Encoders, Embeddings, and Reductions",
+   "description": "Protein sequence representation: encoders, embeddings, and reductions.",
+   "url": "https://zenodo.org/records/24588822",
+   "date": "2026-11-27",
+   "tags": [
+    "ai-ml",
+    "narzedzia"
+   ],
+   "article_type": null,
+   "id": "r-939d00ab6eaf",
+   "score": 0.3
   },
   {
    "type": "narzedzie",
@@ -13044,6 +13044,20 @@
   },
   {
    "type": "narzedzie",
+   "source": "GitHub · plotly/dash",
+   "title": "dash v4.5.1",
+   "description": "### Removed - [#4136](https://github.com/plotly/dash/pull/4136) Drop Python 3.9 support: Dash now requires Python 3.10 or later, and is tested on 3.10 through 3.14. ### Fixed - [#4162](https://github.com/plotly/dash/pull/4162) Fix the FastAPI websocket handler logging an `Excepti",
+   "url": "https://github.com/plotly/dash/releases/tag/v4.5.1",
+   "date": "2026-11-19",
+   "tags": [
+    "narzedzia",
+    "bazy-danych"
+   ],
+   "id": "r-80a495b52b9e",
+   "score": 1.0
+  },
+  {
+   "type": "narzedzie",
    "source": "GitHub · COMBINE-lab/salmon",
    "title": "salmon v2.12.0",
    "description": "A cleanup, pairing and speed release: - **The one-pass `--online` path is removed.** It was deprecated in 2.6.0. The removal does not change default results. - **`--recoverOrphans` is exact and 28–51× faster.** Its output is byte-identical to the slower search's. A run with the f",
@@ -13055,20 +13069,6 @@
     "narzedzia"
    ],
    "id": "r-fd00e6d81e26",
-   "score": 1.0
-  },
-  {
-   "type": "narzedzie",
-   "source": "GitHub · plotly/dash",
-   "title": "dash v4.5.1",
-   "description": "### Removed - [#4136](https://github.com/plotly/dash/pull/4136) Drop Python 3.9 support: Dash now requires Python 3.10 or later, and is tested on 3.10 through 3.14. ### Fixed - [#4162](https://github.com/plotly/dash/pull/4162) Fix the FastAPI websocket handler logging an `Excepti",
-   "url": "https://github.com/plotly/dash/releases/tag/v4.5.1",
-   "date": "2026-11-19",
-   "tags": [
-    "narzedzia",
-    "bazy-danych"
-   ],
-   "id": "r-80a495b52b9e",
    "score": 1.0
   },
   {
@@ -23569,20 +23569,6 @@
   },
   {
    "type": "research",
-   "source": "Nature Biotechnology",
-   "title": "Biotech news from around the world",
-   "description": "",
-   "url": "https://www.nature.com/articles/s41587-026-03384-x",
-   "date": "2026-11-10",
-   "tags": [
-    "inne"
-   ],
-   "article_type": "eksperymentalne",
-   "id": "r-11b6adfd4954",
-   "score": 4.0
-  },
-  {
-   "type": "research",
    "source": "Nature Methods",
    "title": "In situ profiling of plasma cell clonality with image-based single-cell transcriptomics",
    "description": "",
@@ -24250,6 +24236,20 @@
    ],
    "id": "r-2058ccdfc943",
    "score": 1.0
+  },
+  {
+   "type": "research",
+   "source": "Nature Biotechnology",
+   "title": "Biotech news from around the world",
+   "description": "",
+   "url": "https://www.nature.com/articles/s41587-026-03384-x",
+   "date": "2026-11-10",
+   "tags": [
+    "inne"
+   ],
+   "article_type": "eksperymentalne",
+   "id": "r-11b6adfd4954",
+   "score": 4.0
   },
   {
    "type": "research",
