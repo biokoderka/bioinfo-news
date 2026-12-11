@@ -1201,22 +1201,6 @@
    "score": 4.5
   },
   {
-   "type": "narzedzie",
-   "source": "Zenodo · software",
-   "title": "Deliverome surfaceome library v1: design pipeline, construct catalog, and external review package",
-   "description": "Design pipeline, construct tables, verification tests, and external review brief for the Deliverome v1 pooled, barcoded lentiviral surface-protein ORF library (L1 in code).",
-   "url": "https://zenodo.org/records/24692538",
-   "date": "2026-11-30",
-   "tags": [
-    "genomika",
-    "immunoinformatyka",
-    "narzedzia"
-   ],
-   "article_type": null,
-   "id": "r-e389d645fa24",
-   "score": 0.3
-  },
-  {
    "type": "research",
    "source": "Zenodo · dataset",
    "title": "Data and software for the manuscript \"Hybrid genome sequencing and comparative genomics of nine Pichia manshurica table-olive isolates: insights into salt tolerance and spoilage potential\"",
@@ -1355,6 +1339,22 @@
    ],
    "id": "r-54a59b380933",
    "score": 1.0
+  },
+  {
+   "type": "narzedzie",
+   "source": "Zenodo · software",
+   "title": "Deliverome surfaceome library v1: design pipeline, construct catalog, and external review package",
+   "description": "Design pipeline, construct tables, verification tests, and external review brief for the Deliverome v1 pooled, barcoded lentiviral surface-protein ORF library (L1 in code).",
+   "url": "https://zenodo.org/records/24692538",
+   "date": "2026-11-30",
+   "tags": [
+    "genomika",
+    "immunoinformatyka",
+    "narzedzia"
+   ],
+   "article_type": null,
+   "id": "r-e389d645fa24",
+   "score": 0.3
   },
   {
    "type": "research",
@@ -3680,20 +3680,6 @@
   },
   {
    "type": "narzedzie",
-   "source": "GitHub · depictio/depictio",
-   "title": "depictio v1.24.1",
-   "description": "### Docker Images 🐳 ```plaintext ghcr.io/depictio/depictio:1.24.1 ghcr.io/depictio/depictio:latest ghcr.io/depictio/depictio:stable ghcr.io/depictio/depictio:edge ``` Click to expand the changelog for 1.24.1 ### Changes 📜 #### Documentation Updates 📚",
-   "url": "https://github.com/depictio/depictio/releases/tag/v1.24.1",
-   "date": "2026-11-27",
-   "tags": [
-    "inne",
-    "narzedzia"
-   ],
-   "id": "r-bf550d656a79",
-   "score": 1.0
-  },
-  {
-   "type": "narzedzie",
    "source": "GitHub · Adibvafa/CodonTransformer",
    "title": "CodonTransformer v1.6.9",
    "description": "",
@@ -3704,6 +3690,20 @@
     "narzedzia"
    ],
    "id": "r-109a2fce8113",
+   "score": 1.0
+  },
+  {
+   "type": "narzedzie",
+   "source": "GitHub · depictio/depictio",
+   "title": "depictio v1.24.1",
+   "description": "### Docker Images 🐳 ```plaintext ghcr.io/depictio/depictio:1.24.1 ghcr.io/depictio/depictio:latest ghcr.io/depictio/depictio:stable ghcr.io/depictio/depictio:edge ``` Click to expand the changelog for 1.24.1 ### Changes 📜 #### Documentation Updates 📚",
+   "url": "https://github.com/depictio/depictio/releases/tag/v1.24.1",
+   "date": "2026-11-27",
+   "tags": [
+    "inne",
+    "narzedzia"
+   ],
+   "id": "r-bf550d656a79",
    "score": 1.0
   },
   {
@@ -4709,21 +4709,6 @@
   {
    "type": "narzedzie",
    "source": "Zenodo · software",
-   "title": "libsbgnpy: python library for SBGN",
-   "description": "libsbgnpy is a python library to work with the Systems Biology Graphical Notation (SBGN) with source code available from https://github.com/matthiaskoenig/libsbgnpyFeatures includepython bindings of the SBGN-ML schema…",
-   "url": "https://zenodo.org/records/24564255",
-   "date": "2026-11-26",
-   "tags": [
-    "sieci-systemy",
-    "narzedzia"
-   ],
-   "article_type": null,
-   "id": "r-96c09b44bf5d",
-   "score": 0.3
-  },
-  {
-   "type": "narzedzie",
-   "source": "Zenodo · software",
    "title": "D3.3 - BGC Taxonomy: working material for report",
    "description": "bgc_taxonomy github.com/euremap/bgc_taxonomy: version 0.2 Working materials used for EUREMAP Consortium project Delieverable D3.3 Taxonomy Report Initial release @brunolouro @SantiagoSanchezF Full Changelog…",
    "url": "https://zenodo.org/records/24563621",
@@ -4838,6 +4823,21 @@
    ],
    "id": "r-65d4039fce39",
    "score": 1.0
+  },
+  {
+   "type": "narzedzie",
+   "source": "Zenodo · software",
+   "title": "libsbgnpy: python library for SBGN",
+   "description": "libsbgnpy is a python library to work with the Systems Biology Graphical Notation (SBGN) with source code available from https://github.com/matthiaskoenig/libsbgnpyFeatures includepython bindings of the SBGN-ML schema…",
+   "url": "https://zenodo.org/records/24564255",
+   "date": "2026-11-26",
+   "tags": [
+    "sieci-systemy",
+    "narzedzia"
+   ],
+   "article_type": null,
+   "id": "r-96c09b44bf5d",
+   "score": 0.3
   },
   {
    "type": "narzedzie",
@@ -8675,21 +8675,6 @@
   {
    "type": "narzedzie",
    "source": "Zenodo · software",
-   "title": "vcfcache: cache-based VCF annotation accelerator",
-   "description": "VCFcache accelerates variant annotation by caching the output of a fixed annotation recipe and submitting only cache misses to the original annotator.",
-   "url": "https://zenodo.org/records/24473063",
-   "date": "2026-11-23",
-   "tags": [
-    "genomika",
-    "narzedzia"
-   ],
-   "article_type": null,
-   "id": "r-ed40db0e639f",
-   "score": 0.3
-  },
-  {
-   "type": "narzedzie",
-   "source": "Zenodo · software",
    "title": "mite_web",
    "description": "A repository containing the MITE Wep portal code.",
    "url": "https://zenodo.org/records/24470395",
@@ -8841,6 +8826,21 @@
    ],
    "id": "r-e990b8e3f2c7",
    "score": 1.0
+  },
+  {
+   "type": "narzedzie",
+   "source": "Zenodo · software",
+   "title": "vcfcache: cache-based VCF annotation accelerator",
+   "description": "VCFcache accelerates variant annotation by caching the output of a fixed annotation recipe and submitting only cache misses to the original annotator.",
+   "url": "https://zenodo.org/records/24473063",
+   "date": "2026-11-23",
+   "tags": [
+    "genomika",
+    "narzedzia"
+   ],
+   "article_type": null,
+   "id": "r-ed40db0e639f",
+   "score": 0.3
   },
   {
    "type": "research",
