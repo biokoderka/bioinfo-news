@@ -6540,38 +6540,6 @@
   },
   {
    "type": "research",
-   "source": "Genome Research",
-   "title": "Epigenetic and transcriptomic clocks capture independent aging signals and reveal ‹i›nfixb‹/i› as a modifier of epigenetic aging in a model teleost.",
-   "description": "Biological aging progresses at different rates across individuals, yet identifying the molecular determinants underlying this variation remains a central challenge.",
-   "url": "https://doi.org/10.1101/gr.282193.126",
-   "date": "2026-11-24",
-   "tags": [
-    "genomika",
-    "transkryptomika",
-    "kliniczne"
-   ],
-   "article_type": "eksperymentalne",
-   "id": "r-ceb9d824431a",
-   "score": 2.5
-  },
-  {
-   "type": "research",
-   "source": "Genome Research",
-   "title": "The RNAdecayCafe atlas of RNA half-life estimates across multiple human cell lines.",
-   "description": "RNA expression levels are partially determined by RNA stabilities. Long-lived RNAs accumulate to higher levels than rapidly degraded RNAs when transcribed at the same rate.",
-   "url": "https://doi.org/10.1101/gr.282756.126",
-   "date": "2026-11-24",
-   "tags": [
-    "transkryptomika",
-    "narzedzia",
-    "bazy-danych"
-   ],
-   "article_type": "eksperymentalne",
-   "id": "r-f7714b85aab7",
-   "score": 2.5
-  },
-  {
-   "type": "research",
    "source": "arXiv (q-bio)",
    "title": "Cancer multi-omics joint dimension reduction leads to reliable and interpretable survival predictions",
    "description": "Multi-omics studies are becoming more and more frequent, and are especially suited to decrypt the complexity of dysregulation happening in cancer.",
@@ -7047,20 +7015,6 @@
   },
   {
    "type": "narzedzie",
-   "source": "GitHub · biojava/biojava",
-   "title": "biojava biojava-7.4.0",
-   "description": "### Added * `PairwiseStatisticsAligner`, which computes the score, number of identical positions, length and start and end of a pairwise alignment without a traceback, with memory linear in the length of the target. It follows the same recurrence and tie-breaking as `SmithWaterma",
-   "url": "https://github.com/biojava/biojava/releases/tag/biojava-7.4.0",
-   "date": "2026-11-24",
-   "tags": [
-    "leki",
-    "narzedzia"
-   ],
-   "id": "r-4228e648b5c2",
-   "score": 1.0
-  },
-  {
-   "type": "narzedzie",
    "source": "GitHub · kreshuklab/panseg",
    "title": "panseg 2.3.0",
    "description": "**Full Changelog**: https://github.com/kreshuklab/panseg/compare/2.2.1...2.3.0 ## What's Changed * feat: import multiple files into a time series by @KRiedmiller in https://github.com/kreshuklab/panseg/pull/617 * feat: train 2D models on 3D data by @KRiedmiller in https://github.",
@@ -7071,6 +7025,52 @@
     "narzedzia"
    ],
    "id": "r-3bec890048f3",
+   "score": 1.0
+  },
+  {
+   "type": "research",
+   "source": "Genome Research",
+   "title": "Epigenetic and transcriptomic clocks capture independent aging signals and reveal ‹i›nfixb‹/i› as a modifier of epigenetic aging in a model teleost.",
+   "description": "Biological aging progresses at different rates across individuals, yet identifying the molecular determinants underlying this variation remains a central challenge.",
+   "url": "https://doi.org/10.1101/gr.282193.126",
+   "date": "2026-11-24",
+   "tags": [
+    "genomika",
+    "transkryptomika",
+    "kliniczne"
+   ],
+   "article_type": "eksperymentalne",
+   "id": "r-ceb9d824431a",
+   "score": 2.5
+  },
+  {
+   "type": "research",
+   "source": "Genome Research",
+   "title": "The RNAdecayCafe atlas of RNA half-life estimates across multiple human cell lines.",
+   "description": "RNA expression levels are partially determined by RNA stabilities. Long-lived RNAs accumulate to higher levels than rapidly degraded RNAs when transcribed at the same rate.",
+   "url": "https://doi.org/10.1101/gr.282756.126",
+   "date": "2026-11-24",
+   "tags": [
+    "transkryptomika",
+    "narzedzia",
+    "bazy-danych"
+   ],
+   "article_type": "eksperymentalne",
+   "id": "r-f7714b85aab7",
+   "score": 2.5
+  },
+  {
+   "type": "narzedzie",
+   "source": "GitHub · biojava/biojava",
+   "title": "biojava biojava-7.4.0",
+   "description": "### Added * `PairwiseStatisticsAligner`, which computes the score, number of identical positions, length and start and end of a pairwise alignment without a traceback, with memory linear in the length of the target. It follows the same recurrence and tie-breaking as `SmithWaterma",
+   "url": "https://github.com/biojava/biojava/releases/tag/biojava-7.4.0",
+   "date": "2026-11-24",
+   "tags": [
+    "leki",
+    "narzedzia"
+   ],
+   "id": "r-4228e648b5c2",
    "score": 1.0
   },
   {
@@ -11293,20 +11293,6 @@
   },
   {
    "type": "narzedzie",
-   "source": "GitHub · nextflow-io/nextflow",
-   "title": "nextflow v26.10.7",
-   "description": "- Add `cuda` option to the accelerator directive (#8032) [cfcbe7326] - Add `azure.storage.nodeIdentity` (#8107) [e857655da] - Align `tower.autoLabels` tag keys with the Seqera scheduler (#8106) [2f0bc5a68] - Report the configured provider in the Seqera executor trace name (#8110)",
-   "url": "https://github.com/nextflow-io/nextflow/releases/tag/v26.10.7",
-   "date": "2026-11-20",
-   "tags": [
-    "inne",
-    "narzedzia"
-   ],
-   "id": "r-9a9dafdfffc5",
-   "score": 1.0
-  },
-  {
-   "type": "narzedzie",
    "source": "GitHub · BortonWrightonLabs/DRAM",
    "title": "DRAM v2.0.0-beta45",
    "description": "## 2.0.0-beta45 - 2026-11-20 [87c1722](https://github.com/BortonWrightonLabs/DRAM/commit/87c17222c47545baf4cdc94d607c5e415776a473)...[cb3a926](https://github.com/BortonWrightonLabs/DRAM/commit/cb3a92689e494087ea89aac619e1ddb1452051e6) ### Highlights - Fix bug where summary topic",
@@ -11331,6 +11317,20 @@
     "narzedzia"
    ],
    "id": "r-0e3851aad841",
+   "score": 1.0
+  },
+  {
+   "type": "narzedzie",
+   "source": "GitHub · nextflow-io/nextflow",
+   "title": "nextflow v26.10.7",
+   "description": "- Add `cuda` option to the accelerator directive (#8032) [cfcbe7326] - Add `azure.storage.nodeIdentity` (#8107) [e857655da] - Align `tower.autoLabels` tag keys with the Seqera scheduler (#8106) [2f0bc5a68] - Report the configured provider in the Seqera executor trace name (#8110)",
+   "url": "https://github.com/nextflow-io/nextflow/releases/tag/v26.10.7",
+   "date": "2026-11-20",
+   "tags": [
+    "inne",
+    "narzedzia"
+   ],
+   "id": "r-9a9dafdfffc5",
    "score": 1.0
   },
   {
