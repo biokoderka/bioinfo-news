@@ -4027,26 +4027,6 @@
   {
    "type": "research",
    "source": "bioRxiv",
-   "title": "Where single-cell foundation models help: a public-data benchmark of annotation, in silico perturbation and gene regulatory inference",
-   "description": "Single-cell foundation models (FMs) are proposed as general tools for cell-type annotation, in silico perturbation and gene-regulatory-network inference.",
-   "url": "https://doi.org/10.64898/2026.11.03.763968",
-   "date": "2026-11-26",
-   "tags": [
-    "genomika",
-    "single-cell",
-    "transkryptomika",
-    "ai-ml",
-    "neuronauka",
-    "kliniczne",
-    "narzedzia"
-   ],
-   "article_type": "benchmark",
-   "id": "r-59884b92acb1",
-   "score": 2.0
-  },
-  {
-   "type": "research",
-   "source": "bioRxiv",
    "title": "RNAhub2: prefiltering and compression enable scalable structure-based RNA discovery",
    "description": "RNAhub is an established web server for structure-agnostic RNA homology search that builds multiple sequence alignments with nhmmer and performs downstream structural covariation analysis with R-scape and CaCoFold.",
    "url": "https://doi.org/10.64898/2026.11.24.768864",
@@ -4823,6 +4803,26 @@
    ],
    "id": "r-65d4039fce39",
    "score": 1.0
+  },
+  {
+   "type": "research",
+   "source": "bioRxiv",
+   "title": "Where single-cell foundation models help: a public-data benchmark of annotation, in silico perturbation and gene regulatory inference",
+   "description": "Single-cell foundation models (FMs) are proposed as general tools for cell-type annotation, in silico perturbation and gene-regulatory-network inference.",
+   "url": "https://doi.org/10.64898/2026.11.03.763968",
+   "date": "2026-11-26",
+   "tags": [
+    "genomika",
+    "single-cell",
+    "transkryptomika",
+    "ai-ml",
+    "neuronauka",
+    "kliniczne",
+    "narzedzia"
+   ],
+   "article_type": "benchmark",
+   "id": "r-59884b92acb1",
+   "score": 2.0
   },
   {
    "type": "narzedzie",
@@ -8785,21 +8785,6 @@
   },
   {
    "type": "narzedzie",
-   "source": "Zenodo · software",
-   "title": "pydreg",
-   "description": "An inference-only Python port of dREG (Danko Lab) for detecting active transcriptional regulatory elements (promoters and enhancers) from PRO-seq/GRO-seq nascent-transcription data.",
-   "url": "https://zenodo.org/records/24450648",
-   "date": "2026-11-23",
-   "tags": [
-    "genomika",
-    "narzedzia"
-   ],
-   "article_type": null,
-   "id": "r-c3f5a6e12d8e",
-   "score": 0.3
-  },
-  {
-   "type": "narzedzie",
    "source": "GitHub · ucscGenomeBrowser/kent",
    "title": "kent v506_branch.2",
    "description": "- Several improvements to the BLAT results page based on user feedback, including alignment mouseovers in hgTracks that show the query range and aligned bases - Mismatch and insertion marks on alignment tracks are brighter and now have mouseovers that explain what they are - Fixe",
@@ -8826,6 +8811,21 @@
    ],
    "id": "r-e990b8e3f2c7",
    "score": 1.0
+  },
+  {
+   "type": "narzedzie",
+   "source": "Zenodo · software",
+   "title": "pydreg",
+   "description": "An inference-only Python port of dREG (Danko Lab) for detecting active transcriptional regulatory elements (promoters and enhancers) from PRO-seq/GRO-seq nascent-transcription data.",
+   "url": "https://zenodo.org/records/24450648",
+   "date": "2026-11-23",
+   "tags": [
+    "genomika",
+    "narzedzia"
+   ],
+   "article_type": null,
+   "id": "r-c3f5a6e12d8e",
+   "score": 0.3
   },
   {
    "type": "narzedzie",
@@ -9921,21 +9921,6 @@
    ],
    "id": "r-e01355d9f046",
    "score": 1.0
-  },
-  {
-   "type": "research",
-   "source": "bioRxiv",
-   "title": "Trajectory fit alone does not identify causal edges: a white-box masked ODE benchmark for trans-omics digital twins of drug action mechanisms",
-   "description": "Dynamic multi-omics models infer drug mechanisms from trajectories, but trajectory accuracy alone cannot verify that learned regulatory edges are mechanistically correct.",
-   "url": "https://doi.org/10.64898/2026.09.22.753490",
-   "date": "2026-11-20",
-   "tags": [
-    "wielo-omika",
-    "modelowanie"
-   ],
-   "article_type": "benchmark",
-   "id": "r-107899a679ed",
-   "score": 2.0
   },
   {
    "type": "research",
@@ -11318,6 +11303,21 @@
    ],
    "id": "r-0e3851aad841",
    "score": 1.0
+  },
+  {
+   "type": "research",
+   "source": "bioRxiv",
+   "title": "Trajectory fit alone does not identify causal edges: a white-box masked ODE benchmark for trans-omics digital twins of drug action mechanisms",
+   "description": "Dynamic multi-omics models infer drug mechanisms from trajectories, but trajectory accuracy alone cannot verify that learned regulatory edges are mechanistically correct.",
+   "url": "https://doi.org/10.64898/2026.09.22.753490",
+   "date": "2026-11-20",
+   "tags": [
+    "wielo-omika",
+    "modelowanie"
+   ],
+   "article_type": "benchmark",
+   "id": "r-107899a679ed",
+   "score": 2.0
   },
   {
    "type": "narzedzie",
